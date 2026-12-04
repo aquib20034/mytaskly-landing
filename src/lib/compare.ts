@@ -22,7 +22,7 @@ export const comparisons: Comparison[] = [
   {
     slug: "jira",
     name: "Jira",
-    title: "MyTaskly vs Jira for software houses",
+    title: "MyTaskly vs Jira: Alternative With CRM and HR",
     description:
       "Jira tracks engineering work. MyTaskly runs the whole software house: projects, CRM, HR and chat in one workspace, at one price for the team.",
     answer:
@@ -50,7 +50,7 @@ export const comparisons: Comparison[] = [
   {
     slug: "bitrix24",
     name: "Bitrix24",
-    title: "MyTaskly vs Bitrix24 for software houses",
+    title: "MyTaskly vs Bitrix24: A Simpler Alternative",
     description:
       "Bitrix24 is a broad business suite. MyTaskly is a focused workspace for software houses: projects, CRM, HR and chat, without the features you never open.",
     answer:
