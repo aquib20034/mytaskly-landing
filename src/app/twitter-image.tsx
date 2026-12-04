@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "MyTaskly: projects, CRM, HR and chat in one workspace";
+export const alt = "MyTaskly: project management, CRM, HR and chat in one workspace";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -25,10 +25,10 @@ export default function TwitterImage() {
         <div style={{ display: "flex", fontSize: 34, fontWeight: 700, color: "#b3c4f7" }}>MyTaskly</div>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ display: "flex", fontSize: 76, fontWeight: 700, lineHeight: 1.05, letterSpacing: -2 }}>
-            Run your software house on one system.
+            Projects, CRM, HR and chat in one workspace.
           </div>
           <div style={{ display: "flex", marginTop: 28, fontSize: 34, color: "#dfe6fb" }}>
-            One flat price for the whole team, not per seat.
+            One employee record. One workspace price.
           </div>
         </div>
         <div style={{ display: "flex", gap: 16 }}>

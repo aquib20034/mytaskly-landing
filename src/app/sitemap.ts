@@ -3,6 +3,8 @@ import { SITE_URL } from "@/lib/config";
 import { guides, posts } from "@/lib/editorial";
 import { comparisons } from "@/lib/compare";
 
+const SITE_LAST_UPDATED = "2026-12-04";
+
 const paths = [
   "",
   "/product",
@@ -25,7 +27,8 @@ const paths = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
+  // A fixed date per deploy-time constant avoids telling Google every page changed on every crawl.
+  const lastModified = new Date(SITE_LAST_UPDATED);
   return paths.map((path) => ({
     url: `${SITE_URL}${path || "/"}`,
     lastModified,

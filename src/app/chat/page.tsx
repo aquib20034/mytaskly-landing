@@ -5,8 +5,8 @@ import { productPages } from "@/lib/site";
 const page = productPages[3];
 
 export const metadata: Metadata = productMetadata(
-  "Chat",
-  "MyTaskly chat is direct messages and groups for the same organization, with unread counts, and it can be turned off per company.",
+  "Team Chat Built Into Projects, CRM and HR",
+  "MyTaskly chat gives direct messages and group chats to the same members, roles and organization as your projects and HR, with no separate chat subscription.",
   "/chat",
 );
 
@@ -15,7 +15,7 @@ export default function ChatPage() {
     <ProductLayout
       kicker={page.kicker}
       title={page.title}
-      lede="MyTaskly chat replaces a separate messenger for day-to-day team conversation. It uses organization members, and a company can switch the module off."
+      lede="MyTaskly chat uses the same people as projects and HR, so there is no second directory to maintain and no separate chat subscription to pay for."
       points={page.points}
       path="/chat"
     />
