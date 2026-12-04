@@ -29,7 +29,7 @@ export const comparisons: Comparison[] = [
       "Choose Jira if you only need deep issue tracking for engineers. Choose MyTaskly if you also run sales, attendance, leave and payroll, and want them in the same place as the projects.",
     rows: [
       { label: "What it covers", mytaskly: "Projects, CRM, HR (attendance, leave, shifts, payroll) and team chat", them: "Project and issue tracking" },
-      { label: "Pricing model", mytaskly: "One flat price per workspace", them: "Per user, per month (Standard listed at $9.05 per user in 2026)" },
+      { label: "Pricing model", mytaskly: "One flat price per workspace", them: "Standard is priced by team-size band when billed annually: $950 a year up to 10 users, $2,450 for 16 to 25, $4,850 for 26 to 50 (checked 4 Dec 2026)" },
       { label: "Sales pipeline and CRM", mytaskly: "Included in the CRM module", them: "Needs a separate tool" },
       { label: "Attendance, leave and payroll", mytaskly: "Included in the HR module", them: "Needs a separate tool" },
       { label: "Team chat", mytaskly: "Built in, using the company directory", them: "Usually Slack or Teams, billed per person" },
@@ -44,8 +44,8 @@ export const comparisons: Comparison[] = [
       "Leave and attendance live in spreadsheets, so project plans miss who is away.",
       "Won deals get re-typed into Jira because sales and delivery live in different tools.",
     ],
-    source: { label: "MyTaskly savings page (Jira list price, checked 2026)", url: "/savings" },
-    checked: "2026-11-06",
+    source: { label: "Jira pricing page, checked 4 Dec 2026", url: "https://www.atlassian.com/software/jira/pricing" },
+    checked: "2026-12-04",
   },
   {
     slug: "bitrix24",

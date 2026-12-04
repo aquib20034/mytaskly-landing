@@ -8,8 +8,8 @@ import { fetchPublicPlans } from "@/lib/api/plans";
 import { breadcrumbJsonLd } from "@/lib/site";
 
 export const metadata: Metadata = productMetadata(
-  "Savings",
-  "See how a project tool, CRM, HR suite, and chat add up per person, and how one MyTaskly workspace changes that bill.",
+  "Savings Calculator: Jira, HubSpot, BambooHR, Slack vs One Workspace",
+  "Pick the tools you pay for and your team size. The calculator uses each vendor's own published prices, checked 4 December 2026, and compares them with the live MyTaskly plans.",
   "/savings",
 );
 
@@ -37,9 +37,10 @@ export default async function SavingsPage() {
               What the stack costs before one workspace.
             </h1>
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-muted">
-              Most teams pay per person for a project board, a CRM, an HR
-              product, and chat. The calculator uses those published list
-              prices beside the MyTaskly workspace plans.
+              Pick the tools you pay for and your team size. The calculator applies each vendor&apos;s own
+              billing rules, such as Jira&apos;s team-size bands and BambooHR&apos;s flat rate up to 25 people,
+              using list prices read from their pricing pages on 4 December 2026, and compares the total
+              with the live MyTaskly plans. If the separate tools are cheaper at your size, it says so.
             </p>
           </div>
         </section>

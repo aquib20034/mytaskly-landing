@@ -133,98 +133,352 @@ export const posts: Article[] = [
   },
   {
     slug: "one-workspace-instead-of-a-stack",
-    title: "What a software house pays for before it has one workspace",
+    title: "What Jira, HubSpot, BambooHR and Slack Cost for a 20-Person Team (2026)",
+    metaTitle: "Jira + HubSpot + BambooHR + Slack Cost for 20 People",
     description:
-      "Jira, Asana, HubSpot, BambooHR, Slack, Notion, monday.com, and Toggl Track each bill per person. Here is how those published list prices add up.",
-    date: "2026-10-02",
+      "Real list prices checked on December 4, 2026: what a 10, 20 and 40-person team pays for Jira, HubSpot, BambooHR and Slack, and why the HR line barely moves.",
+    date: "2026-12-04",
     kicker: "Cost",
     paragraphs: [
-      "A software house rarely buys one system. It buys a board, a CRM, an HR suite, a messenger, a docs tool, and a timer. Each one has its own seats, its own directory, and its own invoice.",
-      "Published list prices in 2026 put Jira Standard near $9.05 per person on monthly billing under 100 users, Asana Starter at $10.99 billed annually, monday.com Basic at $9, HubSpot Sales Hub Starter at a regular $20 per seat, BambooHR Core at $10 per employee (or a $250 monthly floor at 25 people or fewer), Slack Pro at $8.75, Notion Plus at $12, and Toggl Track Starter at $9 billed annually.",
-      "MyTaskly keeps projects, CRM, HR, and chat on one permission model. The savings calculator on this site uses those list prices beside the workspace plans published at api.mytaskly.io, so a team can see the yearly gap. For tools that already bundle projects, CRM and HR, see how [four all-in-one options compare](/blog/all-in-one-hr-crm-project-management-software).",
+      "You added Jira for delivery, HubSpot for sales, BambooHR for leave and Slack for chat, one hire at a time. Each has its own seats, its own directory and its own invoice, so nobody has ever seen the total in one place.",
+      "This guide adds it up from each vendor’s own pricing page, for a team of 10, 20 and 40 people, and shows which lines grow with every hire and which do not. Use it to price your own stack before you decide whether one workspace is worth the move.",
     ],
-  },
-  {
-    slug: "modules-follow-the-company",
-    title: "Modules follow the company, and roles follow the person",
-    description:
-      "How MyTaskly hides CRM, chat, HR, and the rest when a company turns a module off, and how a role still limits what one person can open.",
-    date: "2026-10-02",
-    kicker: "Product",
-    paragraphs: [
-      "MyTaskly is not one screen for every employee. A company turns modules on: projects, CRM, HR, chat, resources, and inventory. A person then gets a role inside that company.",
-      "If CRM is off, the sales dashboard and the CRM menu stay hidden, including for someone who would otherwise see sales. If chat is off, the messenger and its unread count stay out of the sidebar. The same switch exists for HR and resources.",
-      "Inside an enabled module, the role still matters. A member without HR access does not open the employee directory. An invite can require a reporting manager when the role asks for one. The Member role always asks. A custom role can be set to ask as well.",
+    sections: [
+      {
+        heading: "How much do Jira, HubSpot, BambooHR and Slack cost for 20 people?",
+        paragraphs: [
+          "For 20 people, Jira Standard, HubSpot Sales Hub Starter, BambooHR Core and Slack Pro add up to about $9,230 a year with HubSpot’s current promotional price, or about $12,350 at HubSpot’s regular price. That is before tax, add-ons and payroll, on prices checked December 4, 2026.",
+        ],
+      },
+      {
+        heading: "The cost table for 10, 20 and 40 people",
+        paragraphs: [
+          "All figures are yearly list prices in US dollars. Jira is billed annually, HubSpot is per seat, BambooHR is its Core plan and Slack is Pro on monthly billing. HubSpot is shown at its current $7 promotional seat price, with the regular $20 price in the last row.",
+        ],
+        table: {
+          head: ["Tool", "10 people", "20 people", "40 people"],
+          rows: [
+            ["Jira Standard (annual band)", "$950", "$2,450", "$4,850"],
+            ["HubSpot Sales Hub Starter (promo $7)", "$840", "$1,680", "$3,360"],
+            ["BambooHR Core", "$3,000", "$3,000", "from $4,920"],
+            ["Slack Pro (monthly billing)", "$1,050", "$2,100", "$4,200"],
+            ["Total with HubSpot promo", "$5,840", "$9,230", "$17,330"],
+            ["Total with HubSpot at $20", "$7,400", "$12,350", "$23,570"],
+          ],
+        },
+      },
+      {
+        heading: "Why does the HR line barely move below 25 people?",
+        paragraphs: [
+          "BambooHR charges a flat $250 a month for companies with 25 employees or fewer, so a team of 6 and a team of 25 pay the same $3,000 a year. Above 25 it moves to a per-employee price starting at $10.25, with volume discounts applied automatically.",
+          "That makes HR the single biggest line for a small team. It also means a 10-person company pays $300 per person per year for leave and attendance, while Jira costs it $95.",
+        ],
+      },
+      {
+        heading: "Why does Jira get cheaper per person as you grow?",
+        paragraphs: [
+          "Jira Standard on annual billing is priced per team-size band, not per head: $950 up to 10 users, $1,450 up to 15, $2,450 up to 25, $4,850 up to 50 and $9,700 up to 100. Hiring person number 16 therefore adds $1,000 in one step, while person 17 through 25 add nothing.",
+          "Billed monthly, Jira charges more per user. At 25 users the page showed $9.70 per user per month, against about $8.17 a month on the annual band.",
+        ],
+      },
+      {
+        heading: "What these numbers leave out",
+        paragraphs: [
+          "They are published list prices, not quotes. They exclude tax, BambooHR’s payroll add-on, HubSpot’s required onboarding fees on higher plans, any negotiated discount, and tools you may also pay for such as a timer or a docs app. Jira also has a Free plan for up to 10 users with limits, and HubSpot has a free tier for up to 2 users.",
+          "Your real number depends on which plans you need. Treat this as a starting estimate and replace each line with your invoice.",
+        ],
+      },
+      {
+        heading: "How do you compare that with one workspace?",
+        paragraphs: [
+          "Enter your own tools and team size in the [savings calculator](/savings), which uses the same prices and the live MyTaskly plans, and compare it with the [MyTaskly pricing page](/pricing). MyTaskly is narrower than a suite: projects, CRM, HR and chat only, so it is not a replacement for deep issue tracking or accounting.",
+          "If you are weighing wider suites too, see the [comparison of four all-in-one options](/blog/all-in-one-hr-crm-project-management-software), and the [MyTaskly vs Jira](/compare/jira) page.",
+        ],
+      },
     ],
+    faqs: [
+      {
+        q: "How much does Jira cost for 20 people?",
+        a: "On annual billing, Jira Standard for 16 to 25 users is $2,450 a year, which is about $122 per person per year when 20 people use it. Billed monthly, the page listed $9.70 per user per month at 25 users. Prices checked December 4, 2026; Jira also has a free plan for up to 10 users.",
+      },
+      {
+        q: "Does BambooHR charge per employee?",
+        a: "Only above 25 employees. For 25 or fewer, Core is a flat $250 a month. Above that it starts at $10.25 per employee per month, with volume discounts applied automatically. Payroll is a separate add-on, so the figure here covers core HR only. Checked December 4, 2026.",
+      },
+      {
+        q: "Is HubSpot’s $7 seat price permanent?",
+        a: "It is a promotion. HubSpot’s Sales Hub page showed Starter at $7 per seat with the regular $20 price struck through when we checked on December 4, 2026. Because promotions can end, this guide shows both totals, so you can see the cost if the promo is gone.",
+      },
+      {
+        q: "Why is Slack not on the annual price?",
+        a: "The Slack pricing page showed $8.75 per user per month when paying monthly, and that is the figure used here. Paying annually is usually cheaper per user, so treat the Slack line as a ceiling for a team that commits for a year. Checked December 4, 2026.",
+      },
+    ],
+    disclosure:
+      "We make MyTaskly. Figures come from each vendor’s public pricing page, checked on December 4, 2026, and prices change, so confirm with each vendor. Sources: [Jira pricing](https://www.atlassian.com/software/jira/pricing), [HubSpot Sales Hub pricing](https://www.hubspot.com/pricing/sales), [BambooHR pricing](https://www.bamboohr.com/pricing/), [Slack pricing](https://slack.com/pricing).",
+    cta: true,
   },
   {
     slug: "from-lead-to-board",
-    title: "From a lead to a board, without copying the client",
+    title: "CRM and Project Management in One Workspace: From Lead to Delivery",
+    metaTitle: "CRM and Project Management in One Workspace",
     description:
-      "Why a deal and the project it creates should share the same people, instead of living in two products.",
-    date: "2026-10-02",
+      "Why a deal and the project that delivers it break apart in two tools, a five-point check for any CRM and project tool, and how MyTaskly handles it.",
+    date: "2026-12-04",
     kicker: "Workflow",
     paragraphs: [
-      "In a split stack, sales lives in a CRM and delivery lives on a board. The client’s name is typed twice. The person who sold the work is not the person the board knows.",
-      "In MyTaskly the lead, the contacts, and the deal sit in CRM. The project that delivers the work uses the same organization members. A follow-up and a task can name the same person because there is one directory. The [three-handoff test](/blog/all-in-one-hr-crm-project-management-software) shows how to check that in any tool.",
-      "Teams that do not sell can turn CRM off. The projects, the people record, and chat remain. The menu follows that choice.",
+      "A deal is signed in the CRM. Then someone opens the project tool, types the client’s name again, and guesses who is free to start. Three weeks later the account lead and the delivery lead are different people in different systems, and nobody can say who is on leave.",
+      "This guide explains where that handoff breaks, gives you a five-point check to run on any CRM and project management setup, and shows how MyTaskly keeps both on one directory. It also says when two separate tools are still the better choice.",
     ],
+    sections: [
+      {
+        heading: "Can one tool handle both CRM and project management?",
+        paragraphs: [
+          "Yes, for small teams that sell and deliver the same work. A combined workspace keeps leads, deals and projects on one list of people, so the client and the owner are not typed twice. It is a worse fit when you need very deep sales automation or very deep issue tracking from the same tool.",
+        ],
+      },
+      {
+        heading: "Where the lead-to-delivery handoff breaks",
+        paragraphs: [
+          "Three things get lost between a CRM and a separate board. The client record is retyped. The person who sold the work is not a person the board knows. And leave or availability sits in a third place, so the plan ignores it.",
+        ],
+      },
+      {
+        heading: "How MyTaskly handles it",
+        paragraphs: [
+          "Leads, contacts, companies and deals live in the CRM module. A lead can be converted into a deal, and follow-ups and activities are logged on the record you are working. The project that delivers the work uses the same organization members, so a follow-up and a task can name the same person because there is one directory.",
+          "If HR is on, the person on a task is the same employee record used for leave and attendance. A company that does not sell can turn CRM off; the sales menu and dashboard disappear for every role, and projects, people and chat remain. MyTaskly does not create a project from a deal automatically today, so a person still sets up the project; the client and the team are already there.",
+        ],
+      },
+      {
+        heading: "Five questions to ask any CRM and project setup",
+        paragraphs: [
+          "1. Can I find a client once and see its deals and its projects? 2. Is the salesperson in the project tool as the same person? 3. Does the project plan show who is on leave? 4. Do roles and permissions work across both, or do I set them twice? 5. Can I switch off the half I do not use without leaving dead menus?",
+          "Run them against your current tools and against any replacement. The [three-handoff test](/blog/all-in-one-hr-crm-project-management-software) turns the same idea into a pass or fail you can run in an afternoon.",
+        ],
+      },
+      {
+        heading: "When separate tools are the better choice",
+        paragraphs: [
+          "Keep a dedicated CRM if you run complex outbound sequences, territory rules or a large sales team. Keep a dedicated issue tracker if your engineers rely on advanced workflows. MyTaskly is built for software houses, agencies and small businesses of roughly 5 to 60 people, where one shared directory matters more than depth in any single tool.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does MyTaskly create a project when a deal is won?",
+        a: "Not automatically. You convert a lead into a deal in the CRM module, then set up the project in the same workspace. The client record, the organization members and their roles are shared, so you do not retype them, but a person still creates the project and assigns the team.",
+      },
+      {
+        q: "Can I use only the CRM and projects, without HR?",
+        a: "Yes. Platform admins turn modules on per company, so a team can run CRM and projects without HR or chat. When a module is off, its menus and dashboards are hidden for every role rather than left as dead links.",
+      },
+      {
+        q: "Who is this combined approach not right for?",
+        a: "Teams that need deep sales automation, very advanced issue workflows, or accounting in the same tool. In those cases a specialist product per job is a better fit, and our comparison pages for Jira and Bitrix24 say where each is stronger.",
+      },
+    ],
+    disclosure:
+      "We make MyTaskly, so we know it best, and we have described what it does not do. See our [MyTaskly vs Jira](/compare/jira) and [MyTaskly vs Bitrix24](/compare/bitrix24) pages for dated competitor details.",
+    cta: true,
   },
 ];
 
 export const guides: Article[] = [
   {
     slug: "how-mytaskly-fits-together",
-    title: "How MyTaskly fits together",
+    title: "What Is MyTaskly? How the Workspace Fits Together",
+    metaTitle: "What Is MyTaskly? How the Workspace Fits Together",
     description:
-      "The short tour: one company, shared people, and the modules you turn on.",
-    date: "2026-10-02",
+      "A short tour of MyTaskly: one company directory, the four modules (projects, CRM, HR, chat), and how roles and modules decide what each person sees.",
+    date: "2026-12-04",
     kicker: "Start here",
     paragraphs: [
-      "You create an organization. That organization is the company: its members, its roles, and its modules.",
-      "Projects hold the delivery work: boards, lists, calendars, and timelines. People on a task are project members drawn from the company.",
-      "CRM holds leads, contacts, companies, and deals, plus follow-ups and a sales dashboard. HR holds the employee record, attendance, leave, shifts, payroll, and recruitment. Chat is direct messages and groups for those same members.",
-      "A platform admin chooses which of those modules the company can see. A role then decides what one person can do inside the modules that are on.",
+      "MyTaskly is an all-in-one workspace for project management, CRM, HR and team chat. Everything hangs off one company and one directory of people, so you set up who works here once and every module uses it.",
+      "This tour explains the four building blocks in the order you meet them. It takes about three minutes to read and tells you what to switch on first.",
     ],
+    sections: [
+      {
+        heading: "The company and its directory",
+        paragraphs: [
+          "You create an organization. That organization is the company: its members, its roles and its modules. Because the directory is shared, a person added once appears as an assignee on a task, a reporting line in HR and a contact in chat.",
+        ],
+      },
+      {
+        heading: "The four modules",
+        paragraphs: [
+          "Projects hold delivery work as boards, lists, calendars and timelines. CRM holds leads, contacts, companies and deals, with follow-ups and a sales dashboard. HR holds the employee record, attendance, leave, shifts, payroll batches and recruitment. Chat is direct messages and groups for the same members.",
+        ],
+      },
+      {
+        heading: "Modules follow the company, roles follow the person",
+        paragraphs: [
+          "A platform admin chooses which modules the company can see. If CRM is off, the sales dashboard and CRM menu stay hidden for every role, including someone who would otherwise see sales. If chat is off, the messenger and its unread count leave the sidebar. The same switch exists for HR and resources.",
+          "Inside an enabled module, a role decides what one person can do. A member without HR access does not open the employee directory. An invite can require a reporting manager when the role asks for one.",
+        ],
+      },
+      {
+        heading: "What to switch on first",
+        paragraphs: [
+          "Start with Projects and Chat, add CRM when you track clients in MyTaskly, and add HR when attendance and leave move in. Then follow the guides to [run a project board](/learn/run-a-project-board), [work a pipeline](/learn/work-a-pipeline) and [invite someone with a reporting manager](/learn/invite-with-a-reporting-manager).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do I have to use every module?",
+        a: "No. Platform admins enable modules per company, so a team can start with projects and chat and add CRM or HR later. Menus follow those switches, and roles then limit what each person can open inside the modules that are on.",
+      },
+      {
+        q: "Who is MyTaskly built for?",
+        a: "Software houses, agencies and small businesses of roughly 5 to 60 people that want projects, clients and people in one place. It is not aimed at enterprises needing heavy customisation or at teams that need one tool done extremely deeply.",
+      },
+    ],
+    cta: true,
   },
   {
     slug: "run-a-project-board",
-    title: "Run a project board",
+    title: "How to Run a Project Board: Sections, Views and Assignees",
+    metaTitle: "How to Run a Project Board in MyTaskly",
     description:
-      "Sections, views, assignees, and labels on a MyTaskly project.",
-    date: "2026-10-02",
+      "Set up a MyTaskly project board in four steps: create the project, add members, build columns, and switch between board, list, calendar and timeline views.",
+    date: "2026-12-04",
     kicker: "Projects",
     paragraphs: [
-      "Open Projects and create a project. Add the people who should see it. Project membership is separate from the company directory, so not everyone in the company is on every board.",
-      "The board is columns you name and color. The same tasks open as a list, a calendar, or a timeline. A task can have an assignee, labels, a priority, subtasks, comments, and files.",
-      "The assignee list is the project’s members. If HR is on, that person is the same employee record used for leave and attendance.",
+      "A project board shows delivery work as columns you name and colour. In MyTaskly the same tasks also open as a list, a calendar or a timeline, so you plan on one view and report on another without copying anything.",
+      "Follow these four steps to set one up. You need the Projects module on for your company and permission to create projects.",
     ],
+    sections: [
+      {
+        heading: "Step 1: Create the project and add members",
+        paragraphs: [
+          "Open Projects and create a project. Add the people who should see it. Project membership is separate from the company directory, so not everyone in the company is on every board.",
+        ],
+      },
+      {
+        heading: "Step 2: Build the columns",
+        paragraphs: [
+          "The board is columns, called sections, that you name and colour to match how your team delivers, for example Backlog, In progress, Review and Done. Keep the number small enough that every card has an obvious next column.",
+        ],
+      },
+      {
+        heading: "Step 3: Add tasks with an owner",
+        paragraphs: [
+          "A task can have an assignee, labels, a priority, subtasks, comments and files. The assignee list is the project’s members. If HR is on, that person is the same employee record used for leave and attendance, so the plan can reflect who is away.",
+        ],
+      },
+      {
+        heading: "Step 4: Switch views for the job at hand",
+        paragraphs: [
+          "Use the board for daily work, the list for sorting and bulk review, the calendar for dates and the timeline for sequence and deadlines. All four read the same task, so a change in one shows in the others.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can everyone in the company see every project?",
+        a: "No. Project members are separate from the company directory, so you add only the people who should see a board. Organization roles and permissions still apply, so a person also needs access to the Projects module itself to open any project.",
+      },
+      {
+        q: "Which views does a project support?",
+        a: "Kanban board, list, calendar and timeline. They show the same underlying tasks, so assignees, labels, priorities and subtasks stay consistent across views rather than being re-entered per view.",
+      },
+    ],
+    cta: true,
   },
   {
     slug: "work-a-pipeline",
-    title: "Work a pipeline",
+    title: "How to Work a Sales Pipeline: Leads, Follow-Ups and Deals",
+    metaTitle: "How to Work a Sales Pipeline in MyTaskly",
     description:
-      "Leads, follow-ups, and the sales dashboard inside the same workspace.",
-    date: "2026-10-02",
+      "Log follow-ups, convert a lead to a deal and read the sales dashboard in MyTaskly CRM, the same workspace that holds your projects and people.",
+    date: "2026-12-04",
     kicker: "CRM",
     paragraphs: [
-      "CRM is available when the company has the module on. Leads, contacts, companies, and deals share the workspace with projects.",
-      "Log a follow-up or an activity on the record you are working. Templates and auto replies cover the repeated outreach; sequences are coming soon. Managers open the sales dashboard for the numbers.",
-      "If the company turns CRM off, those menus and the sales dashboard are hidden. A reporting manager does not keep a sales link that the company has disabled.",
+      "A pipeline is only useful if every lead has a next step. In MyTaskly, CRM sits in the same workspace as projects, so the people you follow up with and the people who deliver the work share one directory.",
+      "These steps assume the CRM module is on for your company. Without it, the CRM menu and sales dashboard are hidden.",
     ],
+    sections: [
+      {
+        heading: "Step 1: Capture leads, contacts and companies",
+        paragraphs: [
+          "Leads, contacts, companies and deals share the workspace with projects. Add a lead with the company and contact details, so the record you work from is the same one a manager sees later.",
+        ],
+      },
+      {
+        heading: "Step 2: Log a follow-up on every lead",
+        paragraphs: [
+          "Log a follow-up or an activity on the record you are working, so the next step has a date and an owner. Email templates and auto replies cover repeated outreach; sequences are coming soon.",
+        ],
+      },
+      {
+        heading: "Step 3: Convert the lead to a deal",
+        paragraphs: [
+          "When a lead is qualified, convert it to a deal from the lead’s follow-up view. The conversion asks you to confirm, and the deal keeps the link to the lead it came from.",
+        ],
+      },
+      {
+        heading: "Step 4: Read the sales dashboard",
+        paragraphs: [
+          "Managers open the sales dashboard for the numbers instead of asking for a spreadsheet. If the company later turns CRM off, those menus and the dashboard are hidden for every role.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does MyTaskly have email sequences?",
+        a: "Not yet. Today you can use email templates and auto replies for repeated outreach, and sequences are marked as coming soon. If automated multi-step sequences are essential to your sales process, check that against a dedicated CRM before choosing.",
+      },
+      {
+        q: "Who can see the sales dashboard?",
+        a: "Managers and roles that have access to the CRM module. A company that disables CRM hides the sales dashboard and the CRM menu for every role, so the sales view never appears as a dead link for people who do not sell.",
+      },
+    ],
+    cta: true,
   },
   {
     slug: "invite-with-a-reporting-manager",
-    title: "Invite someone and name a reporting manager",
+    title: "How to Invite a Team Member and Set a Reporting Manager",
+    metaTitle: "Invite a Team Member and Set a Reporting Manager",
     description:
-      "When an invite asks for a manager, and what that does to the employee record.",
-    date: "2026-10-02",
+      "Invite someone from team settings, choose their role, and name a reporting manager so leave, attendance and approvals follow the right line.",
+    date: "2026-12-04",
     kicker: "People",
     paragraphs: [
-      "From the team settings, invite a person and choose their organization role. The Member role always asks for a reporting manager. A custom role asks only when that option is turned on in the role editor.",
-      "The manager you pick must be an employee whose role is allowed to receive reports. The invite stores that choice.",
-      "When the person accepts, the reporting line is written onto their employee record. Later leave and attendance use that same record.",
+      "A reporting manager is the person a team member reports to, and leave requests go to managers for approval. MyTaskly asks for the manager at the invite, so the reporting line exists from the first day instead of being added to a spreadsheet later.",
+      "Here is how an invite works, and when the manager field is required.",
     ],
+    sections: [
+      {
+        heading: "Step 1: Invite the person and choose a role",
+        paragraphs: [
+          "From the team settings, invite a person and choose their organization role. The role decides which modules and screens they can open once they join.",
+        ],
+      },
+      {
+        heading: "Step 2: Name the reporting manager",
+        paragraphs: [
+          "The Member role always asks for a reporting manager. A custom role asks only when that option is turned on in the role editor. The manager you pick must be an employee whose role is allowed to receive reports, and the invite stores that choice.",
+        ],
+      },
+      {
+        heading: "Step 3: The person accepts",
+        paragraphs: [
+          "When the person accepts, the reporting line is written onto their employee record. Later leave and attendance use that same record, so approvals reach the right manager without anyone updating a separate list.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is a reporting manager always required?",
+        a: "For the Member role, yes. For a custom role, only when the role editor has that option turned on. Where it is off for a role, the invite does not require a manager.",
+      },
+      {
+        q: "Who can be chosen as a reporting manager?",
+        a: "An employee whose role is allowed to receive reports. Roles are configured in your organization, so check the role editor if someone you expect to choose is not an option.",
+      },
+    ],
+    cta: true,
   },
 ];
 

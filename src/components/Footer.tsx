@@ -11,7 +11,7 @@ const groups = {
     { label: "Chat", href: "/chat" },
   ],
   Learn: [
-    { label: "How it works", href: "/learn" },
+    { label: "Guides", href: "/learn" },
     { label: "Tutorials", href: "/learn/run-a-project-board" },
     { label: "Blog", href: "/blog" },
     { label: "FAQ", href: "/faq" },

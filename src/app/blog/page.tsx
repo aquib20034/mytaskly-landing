@@ -6,8 +6,8 @@ import { productMetadata } from "@/components/ProductLayout";
 import { posts } from "@/lib/editorial";
 
 export const metadata: Metadata = productMetadata(
-  "Blog",
-  "Notes on what a tool stack costs, how MyTaskly modules work, and how a lead and a project share one directory.",
+  "MyTaskly Blog: Tool Costs and All-in-One Software Compared",
+  "Dated, sourced comparisons of what separate tools cost and how all-in-one HR, CRM and project management software compares, from the team that makes MyTaskly.",
   "/blog",
 );
 
@@ -17,9 +17,9 @@ export default function BlogPage() {
       <Header />
       <main className="bg-white">
         <div className="mx-auto max-w-3xl px-6 py-16">
-          <h1 className="text-4xl font-semibold tracking-tight text-navy-950 sm:text-5xl">Blog</h1>
+          <h1 className="text-4xl font-semibold tracking-tight text-navy-950 sm:text-5xl">Blog: what your tool stack really costs</h1>
           <p className="mt-4 text-lg text-ink-muted">
-            How the workspace replaces a stack, and how the modules fit a software house.
+            Dated, sourced comparisons of separate tools and all-in-one software. We make MyTaskly, and every post says so.
           </p>
           <ul className="mt-10 space-y-4">
             {posts.map((post) => (

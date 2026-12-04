@@ -19,12 +19,13 @@ export async function Pricing() {
           <span className="text-sm font-semibold uppercase tracking-wider text-navy-600">
             Pricing
           </span>
-          <h2 className="mt-3 text-3xl font-semibold tracking-tight text-navy-900 sm:text-4xl">
-            Flat pricing. No per-seat penalty.
-          </h2>
+          <h1 className="mt-3 text-3xl font-semibold tracking-tight text-navy-900 sm:text-5xl">
+            MyTaskly pricing: one workspace price, not a seat count
+          </h1>
           <p className="mt-4 text-lg text-ink-muted">
-            One price covers the whole workspace. Add people without a
-            per-seat bill, and turn on only the modules your team uses.
+            Paid plans are priced per workspace, so adding a person does not add a seat charge. Turn on only the
+            modules your team uses, and see what the same team pays for separate tools in the{" "}
+            <a href="/savings" className="font-semibold text-navy-900 underline underline-offset-4">savings calculator</a>.
           </p>
         </div>
 

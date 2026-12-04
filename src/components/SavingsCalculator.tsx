@@ -6,46 +6,15 @@ import { buildRegisterUrl, REGISTER_URL } from "@/lib/config";
 import { planYearlyAmount } from "@/lib/api/plans";
 import { planCoversModules } from "@/lib/plan-inclusions";
 import { usePublicPlans } from "@/lib/use-public-plans";
+import { MAX_PEOPLE, MIN_PEOPLE, PRICES_CHECKED, vendors as apps } from "@/lib/vendor-prices";
 import type { Plan } from "@/lib/types/plan";
 
-type AppPrice = {
-  id: string;
-  name: string;
-  plan: string;
-  price: number;
-  logo: string;
-  pad?: boolean;
-  floor?: { maxPeople: number; monthly: number };
-  /** The MyTaskly module that replaces this app. */
-  module: string;
-};
-
-/** Published list prices, 2026. Not a quote from the vendor. */
-const apps: AppPrice[] = [
-  { id: "jira", module: "projects", name: "Jira", plan: "Standard", price: 9.05, logo: "/brands/jira.svg", pad: true },
-  { id: "asana", module: "projects", name: "Asana", plan: "Starter", price: 10.99, logo: "/brands/asana.png" },
-  { id: "monday", module: "projects", name: "monday.com", plan: "Basic", price: 9, logo: "/brands/monday.png" },
-  { id: "hubspot", module: "crm", name: "HubSpot", plan: "Sales Starter", price: 20, logo: "/brands/hubspot.png" },
-  { id: "bamboohr", module: "hr", name: "BambooHR", plan: "Core", price: 10, logo: "/brands/bamboohr.png", floor: { maxPeople: 25, monthly: 250 } },
-  { id: "slack", module: "chat", name: "Slack", plan: "Pro", price: 8.75, logo: "/brands/slack.png" },
-  { id: "notion", module: "resources", name: "Notion", plan: "Plus", price: 12, logo: "/brands/notion.png" },
-  { id: "toggl", module: "projects", name: "Toggl Track", plan: "Starter", price: 9, logo: "/brands/toggl.png" },
-];
-
 const DEFAULT_ON = new Set(["jira", "hubspot", "bamboohr", "slack"]);
-const MIN_PEOPLE = 1;
-const MAX_PEOPLE = 200;
+/** Plan sizes MyTaskly's Growth plan is written for. Above this we say so instead of overclaiming. */
+const GROWTH_MAX_PEOPLE = 30;
 
 function money(value: number) {
-  return value.toLocaleString("en-US", {
-    minimumFractionDigits: Number.isInteger(value) ? 0 : 2,
-    maximumFractionDigits: 2,
-  });
-}
-
-function monthlyCost(app: AppPrice, people: number) {
-  if (app.floor && people <= app.floor.maxPeople) return app.floor.monthly;
-  return app.price * people;
+  return Math.round(value).toLocaleString("en-US");
 }
 
 export function SavingsCalculator({ plans }: { plans: Plan[] }) {
@@ -53,7 +22,8 @@ export function SavingsCalculator({ plans }: { plans: Plan[] }) {
   const priced = livePlans
     .map((plan) => ({ plan, year: planYearlyAmount(plan) }))
     .filter((item): item is { plan: Plan; year: number } => item.year !== null);
-  const [people, setPeople] = useState(40);
+  const [people, setPeople] = useState(20);
+  const [promo, setPromo] = useState(true);
   const [on, setOn] = useState(() => apps.map((app) => DEFAULT_ON.has(app.id)));
   const [manualId, setManualId] = useState<string | null>(null);
 
@@ -66,17 +36,20 @@ export function SavingsCalculator({ plans }: { plans: Plan[] }) {
   const fallback = covering[0] ?? priced.find((item) => item.plan.is_popular) ?? priced[0];
   const chosen = priced.find((item) => item.plan.id === manualId) ?? fallback;
   const chosenCovers = chosen ? planCoversModules(chosen.plan.slug, needed) : true;
+  const selectedHasHubspot = on[apps.findIndex((app) => app.id === "hubspot")];
   const fill = ((people - MIN_PEOPLE) / (MAX_PEOPLE - MIN_PEOPLE)) * 100;
 
   const yearly = (() => {
     const selected = apps.filter((_, index) => on[index]);
-    const stackYear = selected.reduce((sum, app) => sum + monthlyCost(app, people) * 12, 0);
+    const costs = selected.map((app) => ({ app, cost: app.cost(people, { promo }) }));
+    const stackYear = costs.reduce((sum, item) => sum + item.cost.yearly, 0);
     const mytasklyYear = chosen?.year ?? 0;
     return {
       selected,
+      costs,
       stackYear,
       mytasklyYear,
-      saved: chosen ? Math.max(stackYear - mytasklyYear, 0) : 0,
+      saved: chosen ? stackYear - mytasklyYear : 0,
     };
   })();
 
@@ -155,26 +128,28 @@ export function SavingsCalculator({ plans }: { plans: Plan[] }) {
                 Select at least one app.
               </li>
             ) : (
-              yearly.selected.map((app) => {
-                const floored = app.floor && people <= app.floor.maxPeople;
-                return (
-                  <li
-                    key={app.id}
-                    className="flex items-center justify-between gap-3 border-b border-navy-100 py-3 text-sm"
-                  >
-                    <span className="text-navy-900">
-                      {app.name}
-                      <span className="mt-0.5 block text-[11px] text-ink-muted">{app.plan}</span>
+              yearly.costs.map(({ app, cost }) => (
+                <li
+                  key={app.id}
+                  className="flex items-center justify-between gap-3 border-b border-navy-100 py-3 text-sm"
+                >
+                  <span className="text-navy-900">
+                    {app.name}
+                    <span className="mt-0.5 block text-[11px] text-ink-muted">
+                      {app.plan}, {app.basis}
                     </span>
-                    <span className="shrink-0 text-ink-muted">
-                      {floored ? `$${app.floor?.monthly} / month floor` : `$${money(app.price)} / person`}
+                  </span>
+                  <span className="shrink-0 text-right text-ink-muted">
+                    <span className="block text-sm font-medium text-navy-900">
+                      ${money(cost.yearly)} / year{cost.estimated ? " (est.)" : ""}
                     </span>
-                  </li>
-                );
-              })
+                    <span className="block text-[11px]">{cost.label}</span>
+                  </span>
+                </li>
+              ))
             )}
             <li className="flex items-center justify-between py-3 text-sm font-semibold text-navy-950">
-              <span>Total</span>
+              <span>Total today</span>
               <span>${money(yearly.stackYear)} / year</span>
             </li>
           </ul>
@@ -210,14 +185,16 @@ export function SavingsCalculator({ plans }: { plans: Plan[] }) {
           </p>
           <div className="mt-5 rounded-2xl bg-[#f4f6fb] p-5">
             <div className="flex items-start justify-between gap-4">
-              <p className="text-sm text-ink-muted">Cost savings</p>
+              <p className="text-sm text-ink-muted">
+                {yearly.saved >= 0 ? "Difference per year" : "MyTaskly costs more by"}
+              </p>
               <p className="text-4xl font-semibold tracking-tight text-navy-950 sm:text-5xl">
-                ${money(yearly.saved)}
+                ${money(Math.abs(yearly.saved))}
               </p>
             </div>
             <p className="mt-4 text-sm leading-relaxed text-ink-muted">
               {chosen
-                ? `MyTaskly ${chosen.plan.name} is $${money(yearly.mytasklyYear)} a year for the workspace. The selected apps list at $${money(yearly.stackYear)} a year for ${people} ${people === 1 ? "person" : "people"}.`
+                ? `${yearly.saved >= 0 ? "You would save that much: " : "At this size the separate apps are cheaper. "}MyTaskly ${chosen.plan.name} is $${money(yearly.mytasklyYear)} a year for the whole workspace, against $${money(yearly.stackYear)} a year for the selected apps for ${people} people.`
                 : status === "loading"
                   ? "Loading workspace prices from the MyTaskly plans list."
                   : "Workspace prices come from the MyTaskly plans list."}
@@ -239,13 +216,37 @@ export function SavingsCalculator({ plans }: { plans: Plan[] }) {
           </a>
         </div>
       </div>
-      <p className="mt-4 px-2 text-xs leading-relaxed text-ink-muted">
-        List prices checked in 2026: Jira Standard monthly under 100 users ($9.05), Asana Starter
-        annual ($10.99), monday.com Basic annual ($9), HubSpot Sales Hub Starter regular rate ($20),
-        BambooHR Core ($10 per employee, or $250 per month at 25 people or fewer), Slack Pro ($8.75),
-        Notion Plus ($12), Toggl Track Starter annual ($9). They are published rates, not quotes, and
-        they change.
-      </p>
+      {people > GROWTH_MAX_PEOPLE ? (
+        <p className="mt-4 px-2 text-xs font-semibold leading-relaxed text-navy-700">
+          Our Growth plan is written for teams of 10 to {GROWTH_MAX_PEOPLE}. For {people} people, book a setup call and we will confirm the right plan before you compare.
+        </p>
+      ) : null}
+      {selectedHasHubspot ? (
+        <label className="mt-4 flex items-center gap-2 px-2 text-xs text-ink-muted">
+          <input type="checkbox" checked={promo} onChange={(event) => setPromo(event.target.checked)} />
+          Use HubSpot&apos;s current promotional price ($7 per seat instead of the regular $20)
+        </label>
+      ) : null}
+      <details className="mt-4 px-2 text-xs leading-relaxed text-ink-muted">
+        <summary className="cursor-pointer font-semibold text-navy-800">
+          Where these prices come from (checked {PRICES_CHECKED})
+        </summary>
+        <ul className="mt-2 space-y-1.5">
+          {apps.map((app) => (
+            <li key={app.id}>
+              <a href={app.source} target="_blank" rel="noopener noreferrer" className="font-semibold text-navy-700 underline">
+                {app.name} {app.plan}
+              </a>
+              : {app.basis}.{app.note ? ` ${app.note}` : ""}
+            </li>
+          ))}
+        </ul>
+        <p className="mt-2">
+          These are published list prices read from each vendor&apos;s own pricing page, not quotes. Taxes,
+          add-ons, onboarding fees and negotiated discounts are not included, and vendors change prices, so
+          confirm with each vendor before deciding. MyTaskly prices come live from our plans list.
+        </p>
+      </details>
     </div>
   );
 }
