@@ -41,5 +41,9 @@ export const DEMO_URL = process.env.NEXT_PUBLIC_DEMO_URL?.trim() || "/contact";
 export const CONTACT_EMAIL =
   process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || "hello@mytaskly.io";
 
-/** Google Analytics 4 measurement ID (G-XXXXXXX). Analytics stay off when it is empty. */
-export const GA_ID = process.env.NEXT_PUBLIC_GA_ID?.trim() || "";
+/**
+ * Google Analytics 4 measurement ID. Set in code on purpose: the "MyTaskly" GA4 property lives in the
+ * Neticx Analytics account (neticx.officials@gmail.com), and an environment variable must not point the
+ * site at a property in another Google account. Production only, so local dev is not counted.
+ */
+export const GA_ID = process.env.NODE_ENV === "production" ? "G-NC7S82SDXF" : "";
