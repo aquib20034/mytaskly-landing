@@ -112,7 +112,7 @@ export default async function Page() {
             <p className="mt-4 text-xl leading-relaxed text-ink-muted">
               MyTaskly is an all-in-one business workspace that combines project management, a CRM, HR
               (attendance, leave and payroll) and team chat. Everyone is one person in one directory, so a
-              won deal, the project it creates and the leave that affects its deadline sit in the same place.
+              deal, the project that delivers it and the leave that affects its deadline sit in the same place.
               It is built for agencies, software houses and small businesses of roughly 5 to 60 people.
             </p>
           </div>

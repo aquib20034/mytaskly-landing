@@ -13,9 +13,9 @@ const links = [
 ];
 
 const learnLinks = [
-  { href: "/learn", label: "How it works", detail: "Company, people, and modules" },
+  { href: "/learn", label: "Guides", detail: "Company, people, and modules" },
   { href: "/learn/run-a-project-board", label: "Tutorials", detail: "Boards, pipeline, and invites" },
-  { href: "/blog", label: "Blog", detail: "Cost, modules, and workflow" },
+  { href: "/blog", label: "Blog", detail: "Tool costs and comparisons" },
   { href: "/faq", label: "FAQ", detail: "Short answers" },
 ];
 

@@ -33,9 +33,9 @@ export const productPages = [
   {
     href: "/crm",
     kicker: "CRM",
-    title: "A CRM that hands the won deal straight to the project board",
+    title: "A CRM that sits next to the projects it creates",
     summary:
-      "Track leads, contacts, companies and deals without a second login. When a deal is won, the work starts in the same workspace, with no re-typing.",
+      "Track leads, contacts, companies and deals without a second login. Convert a lead to a deal, then plan the delivery in the same workspace with the same people.",
     points: [
       "Leads, contacts, companies, and deals",
       "Follow-ups, activities, and email threads",
@@ -123,6 +123,52 @@ export const faqs = [
   },
 ];
 
+export const moreFaqs = [
+  {
+    q: "Does MyTaskly have a free plan?",
+    a: "Yes. MyTaskly currently lists a Free plan for very small teams, with up to 3 members, projects, tasks, timelines and team chat, and no card needed. Higher plans add modules such as CRM and HR. Plans and prices load live on the pricing page, so check there for today’s details.",
+  },
+  {
+    q: "How does the savings calculator work?",
+    a: "It adds the published list prices of the tools you tick, for your team size, using each vendor’s own billing rules such as Jira’s team-size bands and BambooHR’s flat rate up to 25 people. It then compares the total with the cheapest live MyTaskly plan that covers the same jobs. Vendor prices were checked on December 4, 2026.",
+  },
+  {
+    q: "What is a reporting manager in MyTaskly?",
+    a: "A reporting manager is the person a team member reports to. MyTaskly asks for one when you invite someone, always for the Member role and optionally for custom roles. The line is saved on the employee record, so leave and attendance use the same structure as everything else.",
+  },
+  {
+    q: "Does MyTaskly replace accounting or payroll software?",
+    a: "It does not include accounting. The HR module covers the employee directory, attendance, leave, shifts and payroll batches. If you need statutory payroll or tax filing for your country, confirm it on a setup call before you decide, because requirements differ widely.",
+  },
+  {
+    q: "How do I get help choosing which modules to start with?",
+    a: "Book a free 15-minute setup call and we will go through your current tools and suggest which modules to switch on first. Most teams start with projects and chat, then add CRM or HR when they are ready to move those jobs in.",
+  },
+];
+
+export const pricingFaqs = [
+  {
+    q: "How much does MyTaskly cost?",
+    a: "MyTaskly has a Free plan and paid workspace plans that are priced per workspace, not per person. The current plans and prices are shown on this page and load live from our plans list, so they are always the ones you would be charged. Book a setup call if you want help choosing.",
+  },
+  {
+    q: "Is MyTaskly priced per user?",
+    a: "Paid plans are priced per workspace, so adding a person does not add a seat charge. The Free plan is limited to a small number of members, shown on its plan card. Check the cards above for each plan’s current member limits before you invite your team.",
+  },
+  {
+    q: "Which plan includes CRM and HR?",
+    a: "At the time of writing, Starter covers projects, timelines and team chat, and Growth adds CRM, HR and resources. Plans change, so the cards above are the source of truth for what each plan includes today, and the modules a company can see are switched on per company.",
+  },
+  {
+    q: "Do I need a credit card to start?",
+    a: "The Free plan lists no card needed. For paid plans you choose a plan after you create your workspace, and you can book a free 15-minute call first if you want us to confirm the right one for your team size.",
+  },
+  {
+    q: "How does the price compare with separate tools?",
+    a: "Separate apps bill per person, and some use team-size bands or flat floors, so the gap depends on your size. Use the savings calculator with your own tools and team size, or read our cost breakdown for Jira, HubSpot, BambooHR and Slack at 10, 20 and 40 people.",
+  },
+];
+
 export function organizationJsonLd() {
   return {
     "@context": "https://schema.org",
@@ -173,11 +219,11 @@ export function softwareJsonLd() {
   };
 }
 
-export function faqJsonLd() {
+export function faqJsonLd(items: readonly { q: string; a: string }[] = faqs) {
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: faqs.map((item) => ({
+    mainEntity: items.map((item) => ({
       "@type": "Question",
       name: item.q,
       acceptedAnswer: { "@type": "Answer", text: item.a },
