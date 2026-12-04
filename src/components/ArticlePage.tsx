@@ -92,7 +92,17 @@ export function ArticlePage({
             {article.kicker}
           </p>
           <h1 className="mt-3 text-4xl font-semibold tracking-tight text-navy-950">{article.title}</h1>
-          <p className="mt-3 text-sm text-ink-muted">{article.date}</p>
+          <p className="mt-3 text-sm text-ink-muted">
+            <time dateTime={article.date}>
+              Updated{" "}
+              {new Date(`${article.date}T00:00:00Z`).toLocaleDateString("en-GB", {
+                day: "numeric",
+                month: "long",
+                year: "numeric",
+                timeZone: "UTC",
+              })}
+            </time>
+          </p>
           <div className="mt-8 space-y-4 text-base leading-relaxed text-ink-muted">
             {article.paragraphs.map((paragraph) => (
               <p key={paragraph}>{renderText(paragraph)}</p>
