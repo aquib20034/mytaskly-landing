@@ -7,7 +7,7 @@ import { GA_ID } from "@/lib/config";
 type Gtag = (...args: unknown[]) => void;
 
 /**
- * Loads GA4 when NEXT_PUBLIC_GA_ID is set, and sends one event for every click on an
+ * Loads GA4 (ID set in src/lib/config.ts) and sends one event for every click on an
  * element with a data-track attribute (for example data-track="start_free_hero").
  */
 export function Analytics() {
