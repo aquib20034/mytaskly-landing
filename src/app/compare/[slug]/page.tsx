@@ -85,6 +85,15 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
             </Link>
             .
           </p>
+          <p className="mt-2 text-xs text-ink-muted">
+            We make MyTaskly, so we describe its limits as plainly as {item.name}&apos;s. {item.name} details
+            were checked on {new Date(item.checked).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}.
+            Want your own numbers? Use the{" "}
+            <Link href="/savings" className="underline underline-offset-2">
+              savings calculator
+            </Link>
+            .
+          </p>
         </section>
 
         <section className="mx-auto grid max-w-5xl gap-4 px-6 pb-16 md:grid-cols-2">

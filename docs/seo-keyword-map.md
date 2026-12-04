@@ -24,3 +24,5 @@ Next posts (validate volume/KD in Semrush first)
 2. Jira alternative that includes CRM and HR
 3. Leave and attendance software for small software companies
 4. Zoho One alternatives for teams under 25
+
+Pricing facts used in the calculator and blog were read from vendor pages on 4 Dec 2026 (see src/lib/vendor-prices.ts). Re-check monthly.
