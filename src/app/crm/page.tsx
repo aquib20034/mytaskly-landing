@@ -5,8 +5,8 @@ import { productPages } from "@/lib/site";
 const page = productPages[1];
 
 export const metadata: Metadata = productMetadata(
-  "CRM",
-  "MyTaskly CRM tracks leads, contacts, companies, and deals, with follow-ups, email, a sales dashboard, and an optional scraping agent.",
+  "CRM and Sales Pipeline Software for Agencies",
+  "MyTaskly CRM tracks leads, contacts, companies and deals, then hands won work to the project board in the same workspace. Includes a sales dashboard.",
   "/crm",
 );
 
@@ -15,7 +15,7 @@ export default function CrmPage() {
     <ProductLayout
       kicker={page.kicker}
       title={page.title}
-      lede="MyTaskly CRM is the pipeline inside the same workspace as delivery. When a company turns CRM off, the sales menu and dashboard disappear for every role."
+      lede="MyTaskly CRM tracks leads, contacts, companies and deals in the same workspace as your projects, so a won deal becomes a board instead of a re-typed brief."
       points={page.points}
       path="/crm"
     />

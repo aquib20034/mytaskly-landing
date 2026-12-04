@@ -22,7 +22,7 @@ const learnLinks = [
 const blurbs: Record<string, string> = {
   Projects: "Boards, lists, and timelines",
   CRM: "Leads, deals, and the sales dashboard",
-  People: "Directory, attendance, leave, and payroll",
+  HR: "Directory, attendance, leave, and payroll",
   Chat: "Messages on the same directory",
 };
 

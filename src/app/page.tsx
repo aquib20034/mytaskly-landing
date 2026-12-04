@@ -52,13 +52,13 @@ export default async function Page() {
         <section className="overflow-hidden bg-white">
           <div className="mx-auto max-w-6xl px-6 pb-8 pt-16 sm:pt-20">
             <p className="text-sm font-semibold text-navy-600">
-              For software houses and agencies
+              For agencies, software houses and growing teams
             </p>
             <h1 className="mt-4 max-w-4xl text-5xl font-semibold leading-[0.98] tracking-tight text-navy-950 sm:text-7xl">
-              Run your software house on one system.
+              Projects, CRM, HR and chat in one workspace.
             </h1>
             <p className="mt-5 max-w-2xl text-2xl font-medium leading-snug text-ink-muted">
-              Projects, clients, HR, payroll, and chat. One flat price for the whole team, not per seat.
+              Stop paying four vendors that never share a person. MyTaskly puts delivery, sales, attendance and messages on one employee record, at one workspace price.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
@@ -66,7 +66,7 @@ export default async function Page() {
                 data-track="start_free_hero"
                 className="inline-flex h-12 items-center gap-2 rounded-full bg-navy-950 px-6 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-navy-800"
               >
-                Get started
+                Start with MyTaskly
                 <ArrowRight className="h-4 w-4" />
               </a>
               <a
@@ -83,7 +83,7 @@ export default async function Page() {
             {hasPlatformImage ? (
               <img
                 src="/platform.png"
-                alt="The MyTaskly workspace"
+                alt="MyTaskly workspace showing a project board next to team and sales data"
                 className="w-full rounded-2xl border border-navy-100 shadow-[0_30px_80px_rgba(15,23,42,0.12)]"
               />
             ) : (
@@ -104,10 +104,24 @@ export default async function Page() {
           </div>
         </section>
 
+        <section className="bg-white pt-16">
+          <div className="mx-auto max-w-4xl px-6">
+            <h2 className="text-3xl font-semibold tracking-tight text-navy-950 sm:text-4xl">
+              What is MyTaskly?
+            </h2>
+            <p className="mt-4 text-xl leading-relaxed text-ink-muted">
+              MyTaskly is an all-in-one business workspace that combines project management, a CRM, HR
+              (attendance, leave and payroll) and team chat. Everyone is one person in one directory, so a
+              won deal, the project it creates and the leave that affects its deadline sit in the same place.
+              It is built for agencies, software houses and small businesses of roughly 5 to 60 people.
+            </p>
+          </div>
+        </section>
+
         <section className="bg-white py-20">
           <div className="mx-auto max-w-6xl px-6">
             <h2 className="max-w-2xl text-4xl font-semibold tracking-tight text-navy-950 sm:text-5xl">
-              Stop paying for five tools that don&apos;t talk to each other.
+              One person, one record, four jobs done.
             </h2>
             <div className="mt-10 grid gap-4 md:grid-cols-2">
               {productPages.map((page, index) => (
@@ -140,6 +154,13 @@ export default async function Page() {
             <h2 className="max-w-xl text-4xl font-semibold tracking-tight text-navy-950 sm:text-5xl">
               How each team uses it.
             </h2>
+            <p className="mt-4 max-w-2xl text-lg text-ink-muted">
+              The handoffs are where separate tools break: lead to project, project to leave, leave back to
+              the deadline. MyTaskly removes the copy-paste between them.{" "}
+              <Link href="/blog/all-in-one-hr-crm-project-management-software" className="font-semibold text-navy-700 underline">
+                See the three-handoff test and a 20-person cost comparison.
+              </Link>
+            </p>
             <div className="mt-8">
               <StoryRail />
             </div>
@@ -149,8 +170,8 @@ export default async function Page() {
         <section className="bg-white py-20">
           <div className="mx-auto max-w-6xl px-6">
             <h2 className="max-w-3xl text-4xl font-semibold tracking-tight text-navy-950 sm:text-6xl sm:leading-[0.98]">
-              Separate apps bill per person.
-              <span className="mt-2 block text-ink-muted">This does not have to.</span>
+              What does your stack cost per person?
+              <span className="mt-2 block text-ink-muted">Add it up, then compare.</span>
             </h2>
             <div className="mt-10">
               <SavingsCalculator plans={plans} />
@@ -158,13 +179,34 @@ export default async function Page() {
           </div>
         </section>
 
+        <section className="bg-white pb-20">
+          <div className="mx-auto grid max-w-6xl gap-4 px-6 md:grid-cols-2">
+            <div className="rounded-3xl bg-[#e5f8ee] p-7">
+              <h2 className="text-2xl font-semibold text-navy-950">Choose MyTaskly if</h2>
+              <ul className="mt-4 space-y-2 text-sm leading-relaxed text-navy-900">
+                <li>You pay for a project tool, a CRM, an HR tool and chat that do not share data.</li>
+                <li>Project plans miss who is on leave, and won deals get re-typed into boards.</li>
+                <li>You are 5 to 60 people and want one login and one permission model.</li>
+              </ul>
+            </div>
+            <div className="rounded-3xl bg-paper p-7">
+              <h2 className="text-2xl font-semibold text-navy-950">Look elsewhere if</h2>
+              <ul className="mt-4 space-y-2 text-sm leading-relaxed text-navy-900">
+                <li>Your engineers need deep issue workflows (compare <Link href="/compare/jira" className="underline">Jira</Link>).</li>
+                <li>You need telephony, websites and marketing in one suite (compare <Link href="/compare/bitrix24" className="underline">Bitrix24</Link>).</li>
+                <li>You need a full accounting system or a large, customised enterprise rollout.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
         <section className="bg-paper py-20">
           <div className="mx-auto max-w-6xl px-6">
             <h2 className="text-4xl font-semibold tracking-tight text-navy-950">
-              Answers, in short
+              Questions people ask before switching
             </h2>
             <dl className="mt-8 grid gap-4 md:grid-cols-2">
-              {faqs.slice(0, 4).map((item) => (
+              {faqs.slice(0, 6).map((item) => (
                 <div key={item.q} className="rounded-3xl bg-white p-6 shadow-card">
                   <dt className="text-lg font-semibold text-navy-950">{item.q}</dt>
                   <dd className="mt-2 text-sm leading-relaxed text-ink-muted">{item.a}</dd>
