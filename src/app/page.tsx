@@ -9,7 +9,6 @@ import { BoardScreen } from "@/components/ProductFrame";
 import { StoryRail } from "@/components/StoryRail";
 import { JsonLd } from "@/components/JsonLd";
 import { DEMO_URL, REGISTER_URL } from "@/lib/config";
-import { TrialTerms } from "@/components/TrialTerms";
 import { fetchPublicPlans } from "@/lib/api/plans";
 import { faqJsonLd, faqs, productPages } from "@/lib/site";
 
@@ -52,13 +51,13 @@ export default async function Page() {
         <section className="overflow-hidden bg-white">
           <div className="mx-auto max-w-6xl px-6 pb-8 pt-16 sm:pt-20">
             <p className="text-sm font-semibold text-navy-600">
-              For agencies, software houses and growing teams
+              For software houses and agencies with 5 to 60 people
             </p>
             <h1 className="mt-4 max-w-4xl text-5xl font-semibold leading-[0.98] tracking-tight text-navy-950 sm:text-7xl">
-              Projects, CRM, HR and chat in one workspace.
+              Know who&apos;s on leave before you promise the deadline.
             </h1>
             <p className="mt-5 max-w-2xl text-2xl font-medium leading-snug text-ink-muted">
-              Stop paying four vendors that never share a person. MyTaskly puts delivery, sales, attendance and messages on one employee record, at one workspace price.
+              Projects, CRM, HR and chat share one list of people, so your plans, deals and leave stay in one place.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
@@ -66,7 +65,7 @@ export default async function Page() {
                 data-track="start_free_hero"
                 className="inline-flex h-12 items-center gap-2 rounded-full bg-navy-950 px-6 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-navy-800"
               >
-                Start with MyTaskly
+                Start free
                 <ArrowRight className="h-4 w-4" />
               </a>
               <a
@@ -77,7 +76,7 @@ export default async function Page() {
                 Book a 15-minute setup call
               </a>
             </div>
-            <TrialTerms className="mt-3" />
+            <p className="mt-3 text-sm text-ink-muted">Free plan for up to 3 people. No card needed.</p>
           </div>
           <div className="mx-auto max-w-6xl px-6 pb-16">
             {hasPlatformImage ? (
@@ -227,10 +226,10 @@ export default async function Page() {
           <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-6 sm:flex-row sm:items-center">
             <div>
               <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
-                Bring the stack onto one screen.
+                Put projects, deals and leave in one place.
               </h2>
               <p className="mt-2 text-navy-100/80">
-                Projects, clients, and people. Shared from the first invite.
+                Free plan for up to 3 people. No card needed.
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-3">
@@ -239,7 +238,7 @@ export default async function Page() {
                 data-track="start_free_footer_cta"
                 className="inline-flex h-12 items-center rounded-full bg-white px-6 text-sm font-semibold text-navy-950"
               >
-                Get started
+                Start free
               </a>
               <a
                 href={DEMO_URL}
