@@ -28,6 +28,81 @@ export type Article = {
 
 export const posts: Article[] = [
   {
+    slug: "bitrix24-alternatives-small-agencies",
+    title: "Bitrix24 Alternatives for Small Agencies: Prices Checked December 11, 2026",
+    metaTitle: "Bitrix24 Alternatives for Small Agencies (2026)",
+    description:
+      "Bitrix24 alternatives for a 20-person agency: Odoo, Zoho One and MyTaskly compared on published prices, HR and CRM coverage, and who each one fits.",
+    date: "2026-12-11",
+    kicker: "Compare",
+    paragraphs: [
+      "People look for a Bitrix24 alternative for a few common reasons: the plan that includes HR costs more than expected, the tool does more than a small agency needs, or the team wants projects, CRM and leave records to feel like one product. This guide compares three alternatives for a 20-person agency using prices read on each vendor’s own page on December 11, 2026.",
+      "We make MyTaskly, one of the options, so we say where it fits and where it does not. The tools you pick should come out of a trial with your own data, not out of a table.",
+    ],
+    sections: [
+      {
+        heading: "What does Bitrix24 cost for a small agency?",
+        paragraphs: [
+          "Bitrix24 lists a Free plan for 1 to 2 users, then Basic at US$49 a month for 5 users, Standard at US$99 for 50 users and Professional at US$199 for 100 users, all billed yearly and priced per organisation, not per seat. Enterprise starts at US$399 for 250 users. A second set of plans with its Vibecode app builder runs US$69, US$144 and US$289 for the same user bands.",
+          "The detail that decides most agency purchases: on its pricing page, HR management tools and employee hours tracking first appear on Professional, so a 20-person agency that wants HR in the same tool pays US$199 a month, about US$2,388 a year, for a plan sized for 100 users. Standard at US$99 covers CRM, tasks and projects without those HR tools.",
+        ],
+      },
+      {
+        heading: "How do the alternatives compare for 20 people?",
+        paragraphs: [
+          "Published prices on December 11, 2026 for 20 people, before tax and setup. Check each vendor again before you buy.",
+        ],
+        table: {
+          head: ["Option", "Published price", "20 people, per year", "CRM, projects and HR?"],
+          rows: [
+            ["Bitrix24 Standard", "US$99 per month per organisation, up to 50 users, billed yearly", "US$1,188", "CRM and tasks; HR tools start on Professional"],
+            ["Bitrix24 Professional", "US$199 per month per organisation, up to 100 users, billed yearly", "US$2,388", "Includes HR management tools and employee hours tracking"],
+            ["Odoo Standard", "US$7.25 per user per month with a 12-month discount on initial users; US$8.95 regular, billed yearly", "US$1,740 (US$2,148 at the regular price)", "All apps on the plan, including CRM, HR and Project"],
+            ["Zoho One, all-employee", "US$37 per employee per month, billed yearly; every employee must be licensed", "US$8,880 (US$21,600 on the US$90 flexible per-user price)", "Includes CRM, projects and HR apps among 50+"],
+            ["MyTaskly Growth", "US$149 per workspace per month, shown on the monthly pricing view; not per seat", "US$1,788 at the monthly price", "CRM, HR, projects and chat in one workspace"],
+          ],
+        },
+      },
+      {
+        heading: "Which alternative fits which agency?",
+        paragraphs: [
+          "Odoo has the lowest per-year list price for 20 people with CRM, HR and Project included, and it reaches well beyond them into accounting, inventory and more. Plan time to configure it, and note that its first-year discount applies to the initial users only.",
+          "Zoho One is the broadest and the most expensive at 20 people. The all-employee price requires licences for everyone on payroll, so it suits agencies that will use many of its 50+ apps.",
+          "MyTaskly is narrower on purpose: projects, CRM, HR and team chat on one directory, at one workspace price instead of a seat count. At US$1,788 a year on monthly billing it is not the cheapest here. Odoo and Bitrix24 Standard list lower, though Standard has no HR tools. It fits agencies and software houses of roughly 10 to 30 people who want the lead, the project and the employee record to share one directory. It does not cover accounting or inventory.",
+          "Bitrix24 stays a reasonable pick if you want its wider toolset, telephony and automation, and you are happy to pay for the Professional tier to get HR.",
+        ],
+      },
+      {
+        heading: "How should you test them?",
+        paragraphs: [
+          "Three handoffs decide whether an all-in-one tool really is one system. Mark a deal won and create its project: does the client carry over? Put a teammate on leave next week and open the board: can you see it? Invite someone with a reporting manager: does approval go to the right person? Run these on real data in a free trial. If a step needs an export or a second login, you have bought a bundle.",
+          "See our [all-in-one comparison for a 20-person software house](/blog/all-in-one-hr-crm-project-management-software) and the [stack cost breakdown](/blog/one-workspace-instead-of-a-stack) for more prices.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is a good alternative to Bitrix24 for a small agency?",
+        a: "Odoo, Zoho One and MyTaskly are three. Odoo lists the lowest yearly price for 20 people with HR included, Zoho One is the broadest, and MyTaskly is the narrowest, covering projects, CRM, HR and chat. Trial each on your own data.",
+      },
+      {
+        q: "How much does Bitrix24 cost?",
+        a: "On its pricing page on December 11, 2026: Free for 1 to 2 users, Basic US$49, Standard US$99 and Professional US$199 a month per organisation billed yearly, for 5, 50 and 100 users. HR tools first appear on Professional.",
+      },
+      {
+        q: "Is MyTaskly cheaper than Bitrix24?",
+        a: "Not always. MyTaskly Growth is US$149 a month on monthly billing, below Bitrix24 Professional at US$199 billed yearly, but above Bitrix24 Standard at US$99, which has no HR tools. Billing terms differ, so compare like for like.",
+      },
+      {
+        q: "Does Odoo include HR and CRM?",
+        a: "Yes. Odoo Standard lists all apps for one fee per user, including CRM, HR and Project, at US$7.25 per user per month with a 12-month discount for initial users and US$8.95 regular, billed yearly.",
+      },
+    ],
+    disclosure:
+      "We make MyTaskly, so we know it best, and we have described its limits as plainly as the others. Competitor details come from each vendor’s public pricing page, checked on December 11, 2026. Prices change, so confirm current details with each vendor before you buy.",
+    cta: true,
+  },
+  {
     slug: "all-in-one-hr-crm-project-management-software",
     title: "All-in-One HR, CRM and Project Management Software (2026)",
     metaTitle: "All-in-One HR, CRM and Project Management Software",
