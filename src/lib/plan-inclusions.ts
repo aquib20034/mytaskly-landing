@@ -12,9 +12,12 @@ const INCLUSIONS: Record<string, string[]> = {
     "Team chat",
     "One workspace invoice",
   ],
-  growth: [
+  team: [
     "Everything in Starter",
     "CRM",
+  ],
+  growth: [
+    "Everything in Team",
     "HR: directory, attendance, shifts, leave, and payroll records",
     "Resources",
   ],
@@ -24,16 +27,17 @@ export type ModuleInclusion = {
   module: string;
   replaces: string;
   starter: boolean;
+  team: boolean;
   growth: boolean;
 };
 
 export const MODULE_INCLUSIONS: ModuleInclusion[] = [
-  { module: "Projects", replaces: "Jira, Asana, monday.com", starter: true, growth: true },
-  { module: "Chat", replaces: "Slack", starter: true, growth: true },
-  { module: "CRM", replaces: "HubSpot Sales Hub", starter: false, growth: true },
-  { module: "HR", replaces: "BambooHR", starter: false, growth: true },
-  { module: "Resources", replaces: "A separate docs tool", starter: false, growth: true },
-  { module: "Inventory", replaces: "No separate app in this set", starter: false, growth: false },
+  { module: "Projects", replaces: "Jira, Asana, monday.com", starter: true, team: true, growth: true },
+  { module: "Chat", replaces: "Slack", starter: true, team: true, growth: true },
+  { module: "CRM", replaces: "HubSpot Sales Hub", starter: false, team: true, growth: true },
+  { module: "HR", replaces: "BambooHR", starter: false, team: false, growth: true },
+  { module: "Resources", replaces: "A separate docs tool", starter: false, team: false, growth: true },
+  { module: "Inventory", replaces: "No separate app in this set", starter: false, team: false, growth: false },
 ];
 
 export function planDescription(plan: Plan): string {
@@ -59,7 +63,7 @@ export function planFeatureList(plan: Plan): string[] {
 const MODULES_BY_PLAN: Record<string, string[]> = {
   free: ["projects", "chat"],
   starter: ["projects", "chat"],
-  team: ["projects", "chat"],
+  team: ["projects", "chat", "crm"],
   growth: ["projects", "chat", "crm", "hr", "resources"],
   business: ["projects", "chat", "crm", "hr"],
   scale: ["projects", "chat", "crm", "hr", "resources", "inventory"],
