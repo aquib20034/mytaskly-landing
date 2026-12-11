@@ -157,7 +157,7 @@ export const pricingFaqs = [
   },
   {
     q: "Which plan includes CRM and HR?",
-    a: "At the time of writing, Starter covers projects, timelines and team chat, and Growth adds CRM, HR and resources. Plans change, so the cards above are the source of truth for what each plan includes today, and the modules a company can see are switched on per company.",
+    a: "At the time of writing, Starter covers projects, timelines and team chat, Team adds CRM, and Growth adds HR and resources. Plans change, so the cards above are the source of truth for what each plan includes today, and the modules a company can see are switched on per company.",
   },
   {
     q: "Do I need a credit card to start?",

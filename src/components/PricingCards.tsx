@@ -121,11 +121,13 @@ function PricingCard({
 
 function PlanModules({ plans }: { plans: Plan[] }) {
   const starter = plans.find((plan) => plan.slug === "starter");
+  const team = plans.find((plan) => plan.slug === "team");
   const growth = plans.find((plan) => plan.slug === "growth");
-  if (!starter && !growth) return null;
+  if (!starter && !team && !growth) return null;
 
   const columns = [
     starter ? { key: "starter" as const, name: starter.name } : null,
+    team ? { key: "team" as const, name: team.name } : null,
     growth ? { key: "growth" as const, name: growth.name } : null,
   ].filter((column) => column !== null);
 
@@ -135,7 +137,7 @@ function PlanModules({ plans }: { plans: Plan[] }) {
         What each plan turns on
       </h3>
       <p className="mx-auto mt-3 max-w-2xl text-center text-sm leading-relaxed text-ink-muted">
-        HR and CRM stay on Growth. Inventory stays off both plans.
+        CRM starts on Team and HR on Growth. Inventory stays off every plan.
       </p>
       <div className="mt-8 overflow-hidden rounded-2xl border border-navy-100">
         <table className="w-full text-left text-sm">
