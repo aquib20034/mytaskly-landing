@@ -28,6 +28,157 @@ export type Article = {
 
 export const posts: Article[] = [
   {
+    slug: "zoho-one-alternatives",
+    title: "Zoho One Alternatives for Small Agencies: Do the Licence Maths First",
+    metaTitle: "Zoho One Alternatives for Small Agencies (2026)",
+    description:
+      "Zoho One alternatives for agencies of 5 to 60 people: when all-employee pricing beats per-user, plus Odoo, Bitrix24 and MyTaskly, with limits of each.",
+    date: "2026-12-13",
+    kicker: "Compare",
+    paragraphs: [
+      "The quote looks reasonable per person until you notice who it counts. Zoho One’s lower price applies only if you license every employee on payroll, including the designer who will never open the CRM. Take an agency of 20 where only six people in sales and account management need the suite. At list prices, licensing just those six on Flexible User Pricing costs US$6,480 a year, against US$8,880 for licensing all 20 in year one. If ten need it, licensing everyone is cheaper.",
+      "This guide is for owners and operations leads at agencies and software houses of 5 to 60 people. It shows where the two Zoho One prices cross over, then compares Odoo, Bitrix24 and MyTaskly as alternatives, with what each one does not do. We make MyTaskly. Vendor pages were read on December 13, 2026.",
+    ],
+    sections: [
+      {
+        heading: "What is the best Zoho One alternative for a small agency?",
+        paragraphs: [
+          "It depends on what you use. Choose Odoo if you need accounting or stock in the same system, Bitrix24 if you want one price per organisation and a broad toolset, and MyTaskly if you need only projects, CRM, HR and chat. Stay on Zoho One if most of your staff use many of its apps.",
+        ],
+      },
+      {
+        heading: "When is Zoho One’s all-employee price worth it?",
+        paragraphs: [
+          "Zoho’s pricing page showed Standard at US$37 per employee per month on All Employee Pricing and US$90 per user per month on Flexible User Pricing, both on annual licensing. The US$37 figure carried the label “First year only”, so ask what you will pay at renewal before you sign.",
+          "Divide US$37 by US$90 and you get the crossover: about 41%. If fewer than roughly four in ten employees need Zoho One, the flexible price costs less. Above that, licensing everyone is cheaper in year one. The table uses the listed US dollar prices. At renewal, divide your renewal all-employee price by your flexible price to get your new crossover.",
+        ],
+        table: {
+          head: ["Employees on payroll", "All-employee price, first year", "Flexible is cheaper if you license", "Flexible cost at that number, per year"],
+          rows: [
+            ["10", "US$4,440", "4 people or fewer", "US$4,320 for 4"],
+            ["20", "US$8,880", "8 people or fewer", "US$8,640 for 8"],
+            ["40", "US$17,760", "16 people or fewer", "US$17,280 for 16"],
+            ["60", "US$26,640", "24 people or fewer", "US$25,920 for 24"],
+          ],
+        },
+      },
+      {
+        heading: "What happens to the crossover at renewal?",
+        paragraphs: [
+          "The first-year label matters because a higher renewal price moves the line. The renewal prices below are hypothetical, not Zoho’s: they show how to run the sum for 20 employees if Flexible stayed at US$90.",
+        ],
+        table: {
+          head: ["All-employee price at renewal", "All 20 licensed, per year", "Crossover", "What it means for 20 people"],
+          rows: [
+            ["US$37 (first-year figure)", "US$8,880", "About 41%", "Flexible is cheaper up to 8 licences"],
+            ["US$45 (hypothetical)", "US$10,800", "50%", "Flexible is cheaper up to 9 licences; 10 costs the same"],
+            ["US$54 (hypothetical)", "US$12,960", "60%", "Flexible is cheaper up to 11 licences; 12 costs the same"],
+          ],
+        },
+      },
+      {
+        heading: "What should you check on a Zoho One quote?",
+        paragraphs: [
+          "Currency and tax first. Zoho says you pay in the currency of the country where you create your account, and that Zoho One prices do not include VAT. If you are in the Netherlands, Ireland, Canada or Australia, compare your own quote, not a US dollar headline.",
+          "Then count heads. Under Flexible User Pricing, people without a licence are not covered, so a developer who needs leave requests or project boards inside Zoho One needs a seat. The FAQ page we read did not say how contractors count, which matters for agencies, so ask in writing. Zoho also lists an Essentials edition, but the page we read showed no price for it.",
+          "Zoho offers a 30-day trial of Zoho One for up to 10 users. Use it with one real client project rather than sample data. Sources: [Zoho One pricing](https://www.zoho.com/one/pricing/) and the [Zoho One pricing FAQ](https://www.zoho.com/one/pricing/faq.html), read December 13, 2026.",
+        ],
+      },
+      {
+        heading: "How do the Zoho One alternatives compare?",
+        paragraphs: [
+          "Prices and plan details change and often differ by country. We quote a figure only where we could confirm it on the vendor’s own page for this guide.",
+        ],
+        table: {
+          head: ["Option", "How you pay", "HR for a small agency", "Main reason to pass"],
+          rows: [
+            ["Odoo", "Free for one app; per user for all apps", "Included among the apps on paid all-app plans", "In our view, more to configure than a narrow tool"],
+            ["Bitrix24", "Per organisation, by user band", "HR management tools listed first on Professional", "Employee hours tracking needs Professional, US$199 a month billed yearly"],
+            ["MyTaskly", "Per workspace, see the pricing page", "Attendance, shifts, leave and payroll records on Growth", "No accounting or inventory"],
+          ],
+        },
+      },
+      {
+        heading: "Odoo: when you also need finance or stock",
+        paragraphs: [
+          "Odoo is the closest match for the breadth of Zoho One. Its [pricing page](https://www.odoo.com/pricing) lists One App Free for unlimited users of a single app, a Standard plan with all apps on Odoo Online, and a Custom plan that adds Odoo.sh or on-premise hosting, Odoo Studio, multi-company and the external API.",
+          "Odoo’s prices can differ by country and billing period, so read the figure for yours on that page. Check the footnote too: the advertised discount is valid for 12 months and for the users on your first order. Implementation services are not included in the plan price.",
+        ],
+      },
+      {
+        heading: "Bitrix24: when you want one price for the organisation",
+        paragraphs: [
+          "Bitrix24 charges per organisation, not per seat. Billed yearly, its page showed Basic at US$49 a month for 5 users, Standard at US$99 for 50 and Professional at US$199 for 100. Billed monthly the same plans were US$69, US$144 and US$289. A Free plan covers 1 to 2 users.",
+          "For a 20-person agency, look closely at HR. The pricing page first lists HR management tools and employee hours tracking on Professional, which is US$2,388 a year on annual billing against US$1,188 for Standard. Its [plan comparison](https://www.bitrix24.com/prices/compare_cloud_plans.php) also lists absence management, but its text does not show which plans include it, so check that row before you pay for Professional. Our [Bitrix24 alternatives guide](/blog/bitrix24-alternatives-small-agencies) goes further. Source: [Bitrix24 pricing](https://www.bitrix24.com/prices/), read December 13, 2026.",
+        ],
+      },
+      {
+        heading: "MyTaskly: when you only need the delivery side",
+        paragraphs: [
+          "MyTaskly is much narrower than Zoho One. It covers [projects](/projects) with boards, lists, calendars and timelines, a [CRM](/crm) for leads, contacts, companies and deals, [HR](/hr) for attendance, shifts, leave and payroll records, and team chat. All of them use one company directory, so the person you assign a task to is the same record that holds their leave.",
+          "Starter covers projects, timelines and chat, Team adds CRM, and Growth adds HR and resources. Growth, the plan with HR, is written for teams of 10 to 30, so if you are larger, book a setup call to confirm the right plan. Paid plans are priced per workspace rather than per person. Current prices and member limits are on the [pricing page](/pricing), which is the source of truth.",
+          "What it does not do: no accounting, no inventory on current plans, CRM email sequences are still marked coming soon, and winning a deal does not create the project for you. If you need statutory payroll or tax filing for your country, confirm that on a setup call before you rely on it.",
+        ],
+      },
+      {
+        heading: "What if you only need two or three Zoho apps?",
+        paragraphs: [
+          "Leaving Zoho is not the only way to stop paying for the bundle. If your team really uses Zoho CRM and one other app, price those apps on their own Zoho pages and set the total against your Zoho One quote. You keep your data where it is and skip a migration. The trade-off is a separate subscription for each app.",
+        ],
+      },
+      {
+        heading: "How do you move without breaking delivery?",
+        paragraphs: [
+          "Before you cancel anything, list every Zoho app your team opens in a normal week and name what will replace each one. Use the worksheet below. The last column shows where each job sits if MyTaskly is the tool you are testing.",
+          "Note your renewal date and work back at least one full month, so the new tool can run alongside the old one through a real leave approval and a real project kickoff. Move one team first. Keep finance wherever it is unless the new system is meant to replace it.",
+        ],
+        table: {
+          head: ["Job", "Export and check first", "Test in the new tool", "In MyTaskly"],
+          rows: [
+            ["Clients and pipeline", "Contacts, companies, deals and their notes", "Find one client and read its history", "CRM, from the Team plan"],
+            ["Delivery", "Projects, tasks, comments and attachments", "Run one real project kickoff", "Projects, from Starter"],
+            ["Leave and attendance", "Leave balances, attendance history", "Approve one real leave request", "HR, on Growth"],
+            ["Team chat", "Messages and files you must keep", "Hold one week of project talk there", "Chat, from Starter"],
+            ["Accounting and help desk", "Invoices, ledgers, open tickets", "Confirm the replacement before you cancel", "Not included, keep a separate tool"],
+          ],
+        },
+      },
+      {
+        heading: "How do you choose in three questions?",
+        paragraphs: [
+          "Do you need accounting, stock or a website in the same system? If yes, shortlist Zoho One and Odoo. If you want one price per organisation with a broad toolset, add Bitrix24.",
+          "What share of your staff will use the suite? Above about 41%, Zoho’s all-employee price beats its flexible one in the first year. Below it, price Flexible, single Zoho apps and at least one alternative.",
+          "Are your daily jobs just clients, projects, people and chat? Then try a narrower workspace with your own data. Our [four-way comparison](/blog/all-in-one-hr-crm-project-management-software) gives a handoff test to run. You can [estimate what your separate tools cost](/savings), or start on the MyTaskly Free plan and run one client project through it before deciding.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do I have to buy Zoho One for every employee?",
+        a: "No. All Employee Pricing requires a licence for every employee on payroll. Flexible User Pricing lets you license only the people you choose, at a higher rate: US$90, against a first-year US$37, per month on the page we read on December 13, 2026. Zoho says neither plan has a minimum number of licences.",
+      },
+      {
+        q: "How much does Zoho One cost for 20 people?",
+        a: "At the listed US dollar prices, US$8,880 a year on All Employee Pricing, or US$21,600 if all 20 are licensed on Flexible User Pricing, before VAT. The US$37 rate was labelled “First year only” when we checked on December 13, 2026, so confirm the renewal price.",
+      },
+      {
+        q: "Is there a free alternative to Zoho One?",
+        a: "Partly. Odoo lists one app free for unlimited users, Bitrix24 has a Free plan for 1 to 2 users, and MyTaskly has a Free plan for very small teams covering projects and chat. None of these gives an agency a full free replacement for a suite.",
+      },
+      {
+        q: "Does Zoho One include CRM, projects and HR?",
+        a: "Yes, on the Standard edition. Zoho’s plan details page lists Zoho CRM, Zoho Projects, Zoho People and Cliq for chat. If your team will use those and several more apps, the bundle can be good value, especially when most staff need it.",
+      },
+      {
+        q: "Is MyTaskly a full replacement for Zoho One?",
+        a: "No. It covers projects, CRM, HR records and team chat. Zoho One reaches much further, including finance and support apps. MyTaskly suits agencies and software houses whose daily work is clients, delivery and people, and who keep accounting in a separate tool.",
+      },
+    ],
+    disclosure:
+      "We make MyTaskly, so we know it best, and we have described its limits as plainly as the others. Competitor details come from each vendor’s own website, read on December 13, 2026. Prices change and differ by country, so confirm current details with each vendor before you buy.",
+    cta: true,
+  },
+  {
     slug: "bitrix24-alternatives-small-agencies",
     title: "Bitrix24 Alternatives for Small Agencies: Prices Checked December 11, 2026",
     metaTitle: "Bitrix24 Alternatives for Small Agencies (2026)",
