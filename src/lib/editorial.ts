@@ -28,6 +28,123 @@ export type Article = {
 
 export const posts: Article[] = [
   {
+    slug: "jira-alternative-with-crm-and-hr",
+    title: "Jira Alternative With CRM and HR: When Agencies Should Switch",
+    metaTitle: "Jira Alternative With CRM and HR for Agencies",
+    description:
+      "Looking for a Jira alternative with CRM and HR? Compare keeping Jira, Bitrix24, Zoho One and MyTaskly for a 20-person agency, with limits of each.",
+    date: "2026-12-18",
+    kicker: "Compare",
+    paragraphs: [
+      "Picture a common week. A deal closes on Tuesday. On Wednesday someone retypes the client into Jira, plans the first sprint, and puts a developer on it who is on leave next week. Jira did its job. The leave sat in a spreadsheet and the deal sat in another tool, and Jira was never told.",
+      "This guide is for owners and delivery leads at agencies and software houses of 5 to 60 people. It helps you decide whether to replace Jira with one tool that also covers sales and HR, or keep it and fix the gap another way. We compare Jira itself, Bitrix24, Zoho One and MyTaskly. We make MyTaskly.",
+    ],
+    sections: [
+      {
+        heading: "What is the best Jira alternative with CRM and HR?",
+        paragraphs: [
+          "For an agency that runs client work on boards and wants sales, leave and attendance beside them, look at Bitrix24, Zoho One or MyTaskly. Bitrix24 and Zoho One are broad suites. MyTaskly is narrow. If your engineers depend on custom Jira workflows or developer-tool integrations, keep Jira.",
+        ],
+      },
+      {
+        heading: "Should you replace Jira at all?",
+        paragraphs: [
+          "Often the problem is not Jira. It is that three other things live outside it. Before you compare tools, open your Jira project settings with a lead developer and answer the questions below.",
+          "If any answer in the first three rows is yes, keep Jira for engineering and solve CRM and HR separately, at least for now. If all three are no, a replacement is worth a trial.",
+        ],
+        table: {
+          head: ["Check", "If yes", "If no"],
+          rows: [
+            ["Do your boards rely on custom statuses, rules or required fields that block work?", "Keep Jira, or test those exact rules before moving", "Simple boards move easily"],
+            ["Does code activity need to update tickets through an integration?", "Keep Jira for engineering", "One less thing to rebuild"],
+            ["Does a client contract require Jira, or does the client work in your Jira?", "Keep Jira for that client", "You choose the tool"],
+            ["Do account managers or HR avoid opening Jira?", "A shared workspace may help", "The gap may be smaller than it feels"],
+            ["Has anyone been assigned work while on approved leave this quarter?", "Projects and leave need to share a record", "A calendar feed may be enough"],
+          ],
+        },
+      },
+      {
+        heading: "What does Jira cost, and what is missing for an agency?",
+        paragraphs: [
+          "Atlassian’s [Jira pricing page](https://www.atlassian.com/en/software/jira/pricing) showed Free at US$0 for up to 10 users, Standard at US$8.48 and Premium at US$15.56 per user per month, with Enterprise quoted by sales. The page text we read does not say what team size those per-user figures apply to, so do not multiply them by your headcount. It also says annual subscriptions are charged at the user tier closest to your count and can save up to 17%. Get your own number from Atlassian’s calculator. We read it on December 16, 2026 (UTC).",
+          "Jira Free already lists backlog, board, timeline and calendar views. If you have 10 people or fewer and only need delivery tracking, switching to save money makes little sense. Atlassian’s [plan guide](https://support.atlassian.com/jira-cloud-administration/docs/explore-jira-cloud-plans/) says permissions, roles and audit logs are limited on Free.",
+          "What an agency adds around it is a sales pipeline, a leave and attendance record, and team chat. So compare the whole bill: your Jira quote plus your CRM, HR and chat invoices, against one suite.",
+        ],
+      },
+      {
+        heading: "How do the options compare for a 20-person agency?",
+        paragraphs: [
+          "Licence list prices in US dollars, before tax, setup and migration. Bitrix24’s page was read on December 17, 2026, MyTaskly’s on December 18, 2026, and the Jira and Zoho One pages on December 16, 2026 (UTC).",
+        ],
+        table: {
+          head: ["Option", "Published price", "20 people", "Main reason to pass"],
+          rows: [
+            ["Keep Jira Standard", "US$8.48 per user per month", "Get a quote from Atlassian’s calculator", "CRM and HR still live elsewhere"],
+            ["Bitrix24 Standard", "US$99 a month for up to 50 users, billed yearly", "US$1,188 a year", "HR management tools are not listed until Professional"],
+            ["Bitrix24 Professional", "US$199 a month for up to 100 users, billed yearly", "US$2,388 a year", "A large toolset to set up"],
+            ["Zoho One, all employees", "US$37 per employee per month, annual licensing, first year only", "US$8,880 in year one", "Every employee on payroll must be licensed"],
+            ["MyTaskly Growth", "US$100 per workspace per month, up to 30 members", "US$1,200 a year at the monthly price", "Not built for deep engineering workflows"],
+          ],
+        },
+      },
+      {
+        heading: "Bitrix24: one price for the organisation",
+        paragraphs: [
+          "The [Bitrix24 pricing page](https://www.bitrix24.com/prices/) lists tasks with Kanban and Gantt and a basic CRM from the Free plan, which covers 1 to 2 users. Unlimited projects start on Standard. HR management tools and employee hours tracking are first listed on Professional.",
+          "That makes the choice simple to test. If you only need delivery and sales, price Standard at US$99 a month billed yearly (US$144 billed monthly). If you want HR in the same place, price Professional at US$199 (US$289 monthly). Our [Bitrix24 alternatives guide](/blog/bitrix24-alternatives-small-agencies) looks at it in more detail.",
+        ],
+      },
+      {
+        heading: "Zoho One: the broad suite",
+        paragraphs: [
+          "Zoho One is a suite that Zoho describes as 50+ apps, far more than this comparison needs. Its Standard edition showed US$37 per employee per month if you license everyone, or US$90 per user per month if you license only some. Zoho’s page describes these as per user per month with annual licensing. The US$37 figure was labelled first year only, and Zoho says the prices do not include VAT.",
+          "For an agency where only the sales team needs most of the suite, run the headcount sum before you commit. We show it in the [Zoho One alternatives guide](/blog/zoho-one-alternatives). Source: [Zoho One pricing](https://www.zoho.com/one/pricing/).",
+        ],
+      },
+      {
+        heading: "MyTaskly: projects, CRM, HR and chat in one workspace",
+        paragraphs: [
+          "MyTaskly has [projects](/projects) with board, list, calendar and timeline views, a [CRM](/crm) for leads, contacts, companies and deals, [HR](/hr) for attendance, shifts, leave and payroll records, and team chat.",
+          "Its [pricing page](/pricing), read on December 18, 2026, lists four plans per workspace: Free at US$0 for up to 3 members with projects and chat, Starter at US$20 for up to 8 members, Team at US$49 for up to 15 members and adds CRM, and Growth at US$100 for up to 30 members and adds HR and resources. A 20-person agency that wants everything in this guide needs Growth. The Free plan does not include CRM or HR.",
+          "What it does not do matters more when you are leaving Jira. It is not built for custom issue schemes or developer-tool integrations. Winning a deal does not create a project by itself. CRM email sequences are still marked coming soon. There is no accounting. If you rely on statutory payroll or tax filing, confirm it on a setup call first.",
+          "One gap relates to the Tuesday-to-Wednesday story above. We checked our own code on December 18, 2026: assigning a task in MyTaskly does not currently warn you when the person is on approved leave. Leave and tasks share one people directory, but the check is still yours to make. For a direct two-tool view, see [MyTaskly vs Jira](/compare/jira).",
+        ],
+      },
+      {
+        heading: "How do you test a replacement in one week?",
+        paragraphs: [
+          "Use one live client project, not sample data, and leave Jira running. Day one: recreate the board and add the real team. Day two: enter the client and the deal, convert the lead, create the project, and count what you had to type twice. Day three: put one person on approved leave and try to assign them work. Day four: ask two developers to run their normal day in the new tool. Day five: list every report you pulled from Jira last month and try to get each one.",
+          "Decide with that list. Do not assume your Jira history, attachments or workflows will import. Ask each vendor what moves, what does not, and in which format, before you set a cancel date.",
+        ],
+      },
+      {
+        heading: "How do you choose in three questions?",
+        paragraphs: [
+          "Do your engineers need Jira’s workflows? If yes, keep Jira and look for a CRM and HR tool around it.",
+          "Do you want a wide suite or only the delivery side of the business? For wide, trial Bitrix24 or Zoho One. For projects, CRM, HR and chat only, trial MyTaskly.",
+          "Will the whole company use it? Price your real headcount. A per-employee price, a user band and a workspace price behave very differently as you hire.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does Jira have a CRM or HR module?",
+        a: "The Jira pricing and plan pages we read describe project and work tracking: goals, projects, tasks, forms, boards, timelines and reports. They do not present a sales CRM or leave and attendance records as part of Jira, so most agencies pair it with separate tools or a wider suite.",
+      },
+      {
+        q: "Is there a free Jira alternative with CRM and HR?",
+        a: "Be careful with the word free. Bitrix24’s Free plan covers 1 to 2 users and lists a basic CRM, but HR management tools are first listed on Professional. In MyTaskly, HR is part of the Growth plan, and the Free plan does not include CRM or HR.",
+      },
+      {
+        q: "Can I keep Jira for developers and use MyTaskly for everyone else?",
+        a: "Yes, as separate tools. Developers stay in Jira, while sales, leave and attendance sit in MyTaskly. The trade-off is that project assignments in Jira will not see leave held in MyTaskly, so someone still has to check the two.",
+      },
+    ],
+    disclosure:
+      "We make MyTaskly, so we know it best, and we have listed what it does not do. Competitor details come from each vendor’s public pages: Bitrix24 read on December 17, 2026, Atlassian and Zoho on December 16, 2026 (UTC). MyTaskly’s own plans were read on December 18, 2026. Prices and plans change and may differ by country, so confirm them with each vendor before you buy.",
+    cta: true,
+  },
+  {
     slug: "zoho-one-alternatives",
     title: "Zoho One Alternatives for Small Agencies: Do the Licence Maths First",
     metaTitle: "Zoho One Alternatives for Small Agencies (2026)",
