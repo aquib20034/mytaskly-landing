@@ -22,7 +22,7 @@ Method and honesty notes
 Next posts (validate volume/KD in Semrush first)
 1. Bitrix24 alternatives for small agencies (checked-price comparison)
 2. Jira alternative that includes CRM and HR
-3. Leave and attendance software for small software companies
+3. Leave and attendance software for small software companies (PR open 20 Dec 2026)
 4. Zoho One alternatives for teams under 25
 
 Pricing facts used in the calculator and blog were read from vendor pages on 4 Dec 2026 (see src/lib/vendor-prices.ts). Re-check monthly.
