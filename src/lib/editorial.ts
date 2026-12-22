@@ -28,6 +28,116 @@ export type Article = {
 
 export const posts: Article[] = [
   {
+    slug: "odoo-alternatives-small-agencies",
+    title: "Odoo Alternatives for Small Agencies: Price a 20-Person Team Before You Choose",
+    metaTitle: "Odoo Alternatives for Small Agencies (Prices Checked)",
+    description:
+      "Looking for an Odoo alternative for a 5 to 60 person agency? Compare Odoo, Bitrix24 and MyTaskly on a 20-person team with dated prices, plus what each one leaves out.",
+    date: "2026-12-22",
+    kicker: "Compare",
+    paragraphs: [
+      "You asked Odoo for a quote because it does projects, CRM and HR in one system. Then the questions started: which apps do we switch on, who sets them up, and does every person on the team count as a paid user? For a 20-person agency that is a lot of decisions before anyone logs a single hour.",
+      "This guide is for owners and operations leads at software companies and agencies of 5 to 60 people. It prices Odoo for a 20-person team, sets it beside Bitrix24 and MyTaskly, and lists what each option does not do. We make MyTaskly, so we say plainly where it is the weaker choice.",
+    ],
+    sections: [
+      {
+        heading: "What is the best Odoo alternative for a small agency?",
+        paragraphs: [
+          "It depends on what you need to replace. If you want a full ERP with accounting and inventory, Odoo itself, or a larger ERP, is the honest answer. If you mainly need projects, a sales pipeline and HR in one place for a team under 60, a flat-price workspace such as Bitrix24 or MyTaskly can cost far less per year. Price your real headcount before you decide, because Odoo charges per user and the other two do not.",
+        ],
+      },
+      {
+        heading: "What do the top Odoo alternative guides leave out?",
+        paragraphs: [
+          "We read four pages that rank for this topic before writing. ClickUp’s “10 Best Odoo Alternatives” (published June 2025, modified November 2026) lists ten tools, mostly ERPs and accounting products such as NetSuite, SAP Business One and Sage 100, and has no section for small agencies or attendance. Bitrix24’s guide (March 2026, updated June 2026) lists 15 alternatives with Bitrix24 first and has no table. Bonsai’s page (2025) lists ten and gives no prices. Agiled’s page (March 2026, updated April 2026) is the most useful, with a 10-user and 30-user cost table, but it is written by a vendor that ranks itself first.",
+          "None of them prices a small agency team on Odoo’s current per-user plans, and none compares leave and attendance. That is the gap this guide fills. It does not repeat the ERP lists, and it is also written by a vendor, so every price below has a source link and a date you can check.",
+        ],
+      },
+      {
+        heading: "What does Odoo cost for 20 people?",
+        paragraphs: [
+          "Odoo’s [pricing page](https://www.odoo.com/pricing) lists three plans in US dollars per user per month. One App Free is US$0 for one app with unlimited users. Standard is listed at US$31.10 and US$38.90 and includes all apps. Custom is listed at US$61.00 and US$76.20 and adds multi-company, Odoo Studio, an external API and your choice of hosting. A Light User is listed at US$8.90. The page shows two figures for each plan and does not say which is annual billing and which is monthly, and it shows US$24.90 for Standard in what looks like a first-year discount for initial users. We read this through a stored copy of the page whose retrieval date we cannot confirm, so treat these as a range and ask Odoo which basis applies to you.",
+          "Support is by email, Monday to Friday. Implementation services and maintenance of custom code are not included, so a setup partner or your own time is an extra cost that no pricing page shows.",
+        ],
+        table: {
+          head: ["Option", "Published price", "20 people, one year", "What the price covers"],
+          rows: [
+            ["Odoo One App Free", "US$0, one app, unlimited users", "US$0", "One app only. Projects, CRM and HR together need a paid plan"],
+            ["Odoo Standard, lower listed figure", "US$31.10 per user per month", "US$7,464", "All apps, Odoo Online hosting, email support"],
+            ["Odoo Standard, higher listed figure", "US$38.90 per user per month", "US$9,336", "Same plan. The page does not say which figure is annual"],
+            ["Bitrix24 Standard", "US$99 per month billed annually (US$144 monthly), up to 50 users", "US$1,188 billed annually", "CRM, unlimited projects, invoices. HR tools are not listed on this plan"],
+            ["Bitrix24 Professional", "US$199 per month billed annually (US$289 monthly), up to 100 users", "US$2,388 billed annually", "Adds HR management tools and employee hours tracking"],
+            ["MyTaskly Growth", "US$100 per workspace per month, up to 30 members (read December 18, 2026)", "US$1,200", "Projects, CRM, HR (attendance, shifts, leave, payroll records), chat and resources"],
+          ],
+        },
+      },
+      {
+        heading: "Why do the totals differ so much?",
+        paragraphs: [
+          "Odoo bills per person, so a 20-person team pays twenty times the user price. Bitrix24 and MyTaskly bill per workspace within a user limit, so a 20-person team and a 30-person team can sit on the same price. That one difference is most of the gap in the table.",
+          "It is not the whole story. Odoo is an ERP with accounting, inventory and manufacturing, and you are paying for that breadth even if you only open three apps. If you will use it, the price is fair. If you will not, you are paying for a system built for a bigger problem than yours. For the Bitrix24 side of this decision see our [Bitrix24 alternatives guide](/blog/bitrix24-alternatives-small-agencies), and for the Zoho side our [Zoho One guide](/blog/zoho-one-alternatives).",
+        ],
+      },
+      {
+        heading: "Odoo: when it is still the right choice",
+        paragraphs: [
+          "Choose Odoo if you need accounting, invoicing or inventory in the same system, if you run more than one company entity (that needs Custom), or if you have a partner or developer who will configure it for you. The free One App plan is also a real option if one app, with unlimited users, solves your problem.",
+          "Be ready for the setup effort. The vendor guides we read describe Odoo as complex to implement and customise, and its pricing page lists implementation as a separate service. We did not install or test Odoo for this guide, so we make no claim about how its apps behave in use.",
+        ],
+      },
+      {
+        heading: "Bitrix24: flat price, HR only on a higher plan",
+        paragraphs: [
+          "Per [Bitrix24’s pricing page](https://www.bitrix24.com/prices/), read on December 22, 2026, Standard is US$99 a month billed annually for up to 50 users, with CRM, unlimited projects and boards. HR management tools and employee hours tracking appear from Professional at US$199 a month billed annually. The page does not mention leave management or attendance by name, so ask what the HR tools cover before you rely on them.",
+          "That makes Bitrix24 a close match on shape: one price for a whole team. The difference to check is where the HR features start, and how large the product feels to a 10-person team.",
+        ],
+      },
+      {
+        heading: "MyTaskly: HR, CRM and projects on one person record",
+        paragraphs: [
+          "MyTaskly is a workspace with projects, CRM, chat and HR. Its [HR module](/hr) covers an employee directory with departments and teams, attendance with branches and shifts, leave requests with manager approval and payroll batches. The employee record is the same one projects use for assignees. Plans are priced per workspace, not per person, and the [pricing page](/pricing) loads the live plans. The last figures we read were on December 18, 2026: Growth at US$100 a month for up to 30 members, with HR on that plan. We could not re-read the page on December 22, so confirm it before you decide.",
+          "The limits matter more than the features. MyTaskly is not an ERP: it has no accounting, and inventory is not part of any public plan. HR is built for small and mid-size teams, not enterprise HR departments. Email sequences in the CRM are still listed as coming soon, and a won deal does not create a project by itself yet. We could not check our backend code for this run, so these statements come from our own site content and our December 18 check. Confirm anything that decides your purchase on a trial.",
+          "MyTaskly will also not be the cheapest for every team. If you only need one app, Odoo’s free plan or a single-purpose tool costs less. See the [savings calculator](/savings) for how the sums change with team size.",
+        ],
+      },
+      {
+        heading: "How do you test an Odoo alternative in one week?",
+        paragraphs: [
+          "Use real work, not sample data. Day one: add every person, including part-timers and contractors, and note how each one is counted for the price. Day two: create one live client project with tasks and assignees. Day three: add one real lead and move it to a deal. Day four: file and approve a leave request, and record attendance for one day. Day five: export everything and open the file. Ask each vendor, in writing, what the total is for your headcount including setup.",
+        ],
+      },
+      {
+        heading: "How do you choose in three questions?",
+        paragraphs: [
+          "Do you need accounting, invoicing or inventory in the same system? If yes, start with Odoo and price a setup partner.",
+          "Is your team under 30 people and do you mainly need projects, a pipeline and HR? Then a flat-price workspace is worth a trial, and you should compare where HR starts on each plan.",
+          "Who will set it up? If nobody on your team has the time, count that cost first, because it decides which option is cheap in practice.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does Odoo cost for a small agency?",
+        a: "Odoo’s pricing page lists Standard at US$31.10 and US$38.90 per user per month, so 20 users come to about US$7,464 to US$9,336 a year before tax, setup and add-ons. The page does not label which figure is annual billing, so confirm the basis with Odoo before you budget.",
+      },
+      {
+        q: "Is Odoo’s free plan enough for an agency?",
+        a: "Only if one app solves your problem. The One App Free plan allows one app with unlimited users. An agency that wants projects, CRM and HR together needs a paid plan, because the free plan covers a single app only.",
+      },
+      {
+        q: "Is there an Odoo alternative with HR and leave management?",
+        a: "Yes, but the HR depth varies. Bitrix24 lists HR management tools and employee hours tracking from its Professional plan, without naming leave or attendance. MyTaskly includes attendance, shifts, leave requests and payroll records on its Growth plan. Test each with a real leave request before you commit.",
+      },
+      {
+        q: "Does MyTaskly replace Odoo?",
+        a: "Only for part of it. MyTaskly covers projects, CRM, chat and HR for small and mid-size teams. It does not do accounting or inventory, which Odoo does, so a company that needs those should keep an ERP or pair MyTaskly with a separate accounting tool.",
+      },
+    ],
+    disclosure:
+      "We make MyTaskly, so we know it best and have listed what it does not do. Bitrix24 details come from its public pricing page, read on December 22, 2026. Odoo details come from its public pricing page through a stored copy whose retrieval date we could not confirm, and the page does not label annual or monthly billing. MyTaskly’s plans were last read on December 18, 2026 and could not be re-read on December 22, and our backend code was not available for this update. Prices change and may differ by country, so confirm them with each vendor before you buy.",
+    cta: true,
+  },
+  {
     slug: "leave-and-attendance-software-small-software-companies",
     title: "Leave and Attendance Software for Small Software Companies: What to Check Before You Pay",
     metaTitle: "Leave and Attendance Software for Small Software Companies",
