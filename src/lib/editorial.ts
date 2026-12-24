@@ -28,6 +28,115 @@ export type Article = {
 
 export const posts: Article[] = [
   {
+    slug: "monday-com-alternatives-small-agencies",
+    title: "monday.com Alternatives for Small Agencies: Price 20 Seats Before You Switch",
+    metaTitle: "monday.com Alternatives for Small Agencies (Prices Checked)",
+    description:
+      "Looking for a monday.com alternative with CRM and HR for a 5 to 60 person agency? Price 20 seats on monday.com, Bitrix24 and MyTaskly, with dates and limits.",
+    date: "2026-12-24",
+    kicker: "Compare",
+    paragraphs: [
+      "Your agency started on monday.com for boards and deadlines. Then the pipeline needed a CRM, and monday CRM turned out to have its own pricing. Leave requests are still in a shared spreadsheet, and someone has asked whether the same tool can track hours. Each question adds another subscription, and every one of them is billed per person.",
+      "This guide is for owners and operations leads at software companies and agencies of 5 to 60 people. It prices a 20-person team on monday.com, sets it beside Bitrix24 and MyTaskly, and lists what each one does not do. We make MyTaskly, so we say plainly where it is the weaker choice.",
+    ],
+    sections: [
+      {
+        heading: "What is the best monday.com alternative for a small agency?",
+        paragraphs: [
+          "It depends on what is missing from monday.com for you. If you only need better time tracking and client budgets, an agency-focused project tool is the closer fix. If the gap is a sales pipeline and HR next to your projects, a flat-price workspace such as Bitrix24 or MyTaskly can cost less per year, because monday.com bills per seat. Price your real headcount first.",
+        ],
+      },
+      {
+        heading: "What do the top monday.com alternative guides leave out?",
+        paragraphs: [
+          "We read three pages that rank for this topic before writing. Teamwork.com’s guide (published September 18, 2026, updated December 9, 2026) reviews ten tools with prices and a decision matrix, but it ranks its own product first and says almost nothing on CRM and nothing on HR. Bitrix24’s guide (originally 2020, updated March 13, 2026) lists ten tools, labels its comparison table October 2025, names no author and ranks Bitrix24 first. Startups.co.uk’s page (2022, updated January 2024) is about CRM only, and its monday price differs between its table and its text.",
+          "None of them prices a 20-person agency across projects, CRM and HR, and none says what happens to leave and attendance. That is the gap this guide fills. It is also written by a vendor, so every price carries a source link and a date you can check.",
+        ],
+      },
+      {
+        heading: "What does monday.com cost for 20 people?",
+        paragraphs: [
+          "monday.com’s [pricing guide](https://monday.com/blog/product/monday-com-pricing-which-plan-is-right-for-you/), which shows “Updated on Dec 11, 2026” and which we read on December 24, 2026, lists Basic at US$9, Standard at US$12 and Pro at US$19 per seat per month billed annually. Free covers two seats. Paid plans start at three seats and are sold in bundles of 3, 5, 10, 15 and higher, so your real bill can round up to the next bundle. Time tracking columns are listed on Pro. The page says monday CRM, monday dev and monday service have separate pricing and gives no CRM prices. It describes no HR feature. We read the pricing guide, not the interactive pricing page, so confirm the final figure there.",
+        ],
+        table: {
+          head: ["Option", "Published price", "20 people, one year", "What the price covers"],
+          rows: [
+            ["monday.com Basic", "US$9 per seat per month, billed annually", "US$2,160", "Work management boards. CRM and HR are not part of this price"],
+            ["monday.com Standard", "US$12 per seat per month, billed annually", "US$2,880", "More automation and views than Basic. CRM is priced separately"],
+            ["monday.com Pro", "US$19 per seat per month, billed annually", "US$4,560", "Adds time tracking columns. CRM is priced separately"],
+            ["Bitrix24 Standard", "US$99 per month billed annually (US$144 monthly), 50 users included", "US$1,188", "CRM, tasks and projects. HR tools are not listed on this plan"],
+            ["Bitrix24 Professional", "US$199 per month billed annually (US$289 monthly), 100 users included", "US$2,388", "Adds HR management tools and employee hours tracking"],
+            ["MyTaskly Growth", "US$100 per workspace per month, up to 30 members (last read December 18, 2026)", "US$1,200", "Projects, CRM, HR (attendance, shifts, leave, payroll records), chat and resources"],
+          ],
+        },
+      },
+      {
+        heading: "Why do the totals differ so much?",
+        paragraphs: [
+          "monday.com bills per seat, so a 20-person team pays twenty times the seat price and a 30-person team pays thirty times. Bitrix24 and MyTaskly bill per workspace within a user limit, so those two teams can sit on the same price. That one difference explains most of the gap in the table.",
+          "It is not the whole story. The monday.com figures above buy work management only. Add a CRM and an HR tool and you are comparing a stack with a single product. In our own savings calculator, BambooHR’s Core plan was listed at a flat US$250 a month for up to 25 employees when we checked on December 4, 2026, which is US$3,000 a year before payroll. See the [savings calculator](/savings) to test your own headcount, and our [Bitrix24 alternatives guide](/blog/bitrix24-alternatives-small-agencies) for the other flat-price option.",
+        ],
+      },
+      {
+        heading: "monday.com: when it is still the right choice",
+        paragraphs: [
+          "Stay on monday.com if your problem is boards, automations and reporting, and your sales and HR needs are already handled well elsewhere. Its template and integration range is wide, and a five-person team on Basic pays little. It is also the better fit when time tracking is the missing piece and you are willing to move up to Pro.",
+          "Be ready for one trade-off. Every extra person, including part-timers and contractors who only need to see a board, is a seat. If the agency grows from 20 to 30, the bill grows by half.",
+        ],
+      },
+      {
+        heading: "Bitrix24: flat price, HR only on a higher plan",
+        paragraphs: [
+          "Per [Bitrix24’s pricing page](https://www.bitrix24.com/prices/), read on December 24, 2026, Standard is US$99 a month billed annually with 50 users included, and Professional is US$199 a month billed annually with 100 users. HR management tools and employee hours tracking are listed on Professional. The page does not name leave or attendance. The copy we read said prices were as of November 2026 and gave no retrieval date, so we cannot say how fresh it was. Ask Bitrix24 what the HR tools cover before you rely on them.",
+          "Bitrix24 is the closest match on shape: one price for a whole team, with CRM included. The difference to check is where HR starts, and whether a suite with telephony, websites and marketing tools feels like too much for a 10-person team. Our [MyTaskly vs Bitrix24 page](/compare/bitrix24) sets the two side by side.",
+        ],
+      },
+      {
+        heading: "MyTaskly: projects, CRM and HR on one person record",
+        paragraphs: [
+          "MyTaskly is a workspace with projects, CRM, chat and HR. Its [HR module](/hr) covers an employee directory with departments and teams, attendance with branches and shifts, leave requests with manager approval and payroll batches. Its [CRM](/crm) turns a lead into a deal and a deal into planned delivery on a board in the same workspace. Plans are priced per workspace, not per person. CRM starts on the Team plan and HR on Growth, which is the plan in the table above. The [pricing page](/pricing) loads the live plans. The last figures we read were on December 18, 2026. We could not load the page on December 24, so confirm the current price before you decide.",
+          "The limits matter more than the features. MyTaskly is not an ERP: it has no accounting, and inventory is not part of any public plan. A won deal does not create a project by itself, so you create the project in the same workspace and assign the same people. Email sequences in the CRM are listed as coming soon. We checked our own site content and code on December 24, 2026 for these statements. The backend code was not available for this update, so features not described on the site were not checked.",
+          "MyTaskly will also not be the cheapest for every team. A five-person team on monday.com Basic pays US$540 a year at the listed US$9 a seat, which can be less than a workspace plan. Where the price flips depends on how many seats you need and whether you need HR and CRM at all.",
+        ],
+      },
+      {
+        heading: "How do you test a monday.com alternative in one week?",
+        paragraphs: [
+          "Use real work, not sample data. Day one: add every person, including part-timers and contractors, and note how each one is counted in the price. Day two: rebuild one live client project with tasks, assignees and due dates. Day three: add one real lead and move it to a deal. Day four: file and approve a leave request, and record attendance for one day. Day five: export everything and open the file. Then ask each vendor, in writing, what the total is for your headcount.",
+        ],
+      },
+      {
+        heading: "How do you choose in three questions?",
+        paragraphs: [
+          "Is the gap boards and reporting, or sales and HR? If it is boards and reporting, stay on monday.com or try an agency project tool. If it is sales and HR, price a flat-price workspace.",
+          "How many people need a login? Under about eight, per-seat pricing is usually fine. From fifteen up, per-workspace pricing starts to win, and you should compare it on your real headcount.",
+          "Do you need accounting or inventory in the same system? If yes, none of the three options here covers it fully, and you should look at an ERP.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does monday.com cost for a 20-person agency?",
+        a: "monday.com’s pricing guide, updated December 11, 2026, lists Basic at US$9, Standard at US$12 and Pro at US$19 per seat per month billed annually. For 20 seats that is US$2,160, US$2,880 or US$4,560 a year, before bundle rounding. monday CRM is priced separately and the page lists no HR feature.",
+      },
+      {
+        q: "Is there a monday.com alternative with CRM and HR in one price?",
+        a: "Yes, with different depth. Bitrix24 includes CRM on its flat-price plans and lists HR tools and hours tracking from Professional at US$199 a month billed annually. MyTaskly includes CRM from its Team plan and HR from Growth. Test each with a real lead and a real leave request before you commit.",
+      },
+      {
+        q: "Does monday.com have time tracking?",
+        a: "Its pricing guide lists time tracking columns on the Pro plan at US$19 per seat per month billed annually, not on Basic or Standard. Confirm on the interactive pricing page whether your needs, such as timesheets or client budgets, fit what that column offers before you upgrade.",
+      },
+      {
+        q: "Does MyTaskly replace monday.com?",
+        a: "For most agency project work, yes: boards, timelines, assignees and chat are included. It does not match monday.com’s template and integration range, it has no accounting or inventory, and a won deal does not create a project automatically. Run a one-week trial on a live project before you move.",
+      },
+    ],
+    disclosure:
+      "We make MyTaskly, so we know it best and have listed what it does not do. monday.com details come from its public pricing guide, updated December 11, 2026 and read on December 24, 2026; we did not read its interactive pricing page. Bitrix24 details come from its public pricing page, read on December 24, 2026, which gave no retrieval date. BambooHR’s price comes from our savings calculator, checked December 4, 2026. MyTaskly’s plans were last read on December 18, 2026 and could not be re-read on December 24, and our backend code was not available for this update. Prices change and may differ by country, so confirm them with each vendor before you buy.",
+    cta: true,
+  },
+  {
     slug: "odoo-alternatives-small-agencies",
     title: "Odoo Alternatives for Small Agencies: Price a 20-Person Team Before You Choose",
     metaTitle: "Odoo Alternatives for Small Agencies (Prices Checked)",
