@@ -28,6 +28,119 @@ export type Article = {
 
 export const posts: Article[] = [
   {
+    slug: "clickup-alternatives-small-agencies",
+    title: "ClickUp Alternatives for Small Agencies: Count Your Seats Before the 2027 Price Change",
+    metaTitle: "ClickUp Alternatives for Small Agencies: 20-Seat Cost",
+    description:
+      "Comparing ClickUp alternatives for a 5 to 60 person agency? Work out what 20 seats cost, where CRM and HR fit, and when a flat workspace price starts to win.",
+    date: "2026-12-27",
+    kicker: "Compare",
+    paragraphs: [
+      "ClickUp started as the one tool that would hold your tasks, docs and chat. Then the agency grew. Sales wants a pipeline, someone keeps a leave spreadsheet, and the renewal email arrives with a bill that counts every person who ever logged in, including the part-timer who only reads one board.",
+      "This guide is for owners and operations leads at software companies and agencies of 5 to 60 people. It shows how to price 20 seats on ClickUp, where the break-even sits against a flat workspace price, and what you still have to find elsewhere for CRM and HR. We make MyTaskly, so we say where it is the weaker choice.",
+    ],
+    sections: [
+      {
+        heading: "What is the best ClickUp alternative for a small agency?",
+        paragraphs: [
+          "It depends on what is missing from ClickUp for you. If your problem is too much configuration or weak client-side tools, another project tool such as Teamwork.com or ActiveCollab is the closer fix. If the gap is a sales pipeline and HR records next to your projects, a flat-price workspace such as Bitrix24 or MyTaskly can cost less once you have more than about ten people, because ClickUp bills per person. Price your real headcount first.",
+        ],
+      },
+      {
+        heading: "Why look at ClickUp pricing now?",
+        paragraphs: [
+          "ClickUp’s own help article on pricing, which we read on December 27, 2026, says “Price updates begin no earlier than January 2027” and that a price changes at your stated renewal, not mid-term. It gives no new figures, and its page for the plans lists names including Core, Unlimited, Business, Business Plus, Enterprise and Max. So the plan names and prices you remember may not be the ones on your next invoice. Open your renewal date and your seat count before you compare anything.",
+          "One more rule matters for agencies. ClickUp’s help article says one seat is assigned to every user in a workspace, and that owners, admins, members, limited members and permission-controlled guests can all carry a fee. Each paid plan includes some guest seats, and when you run out, inviting another permission-controlled guest adds a paid member seat. If clients and contractors have logins, count them.",
+        ],
+      },
+      {
+        heading: "What do the top ClickUp alternative guides leave out?",
+        paragraphs: [
+          "We read three pages that rank for this topic before writing. ActiveCollab’s guide (last updated December 8, 2025) reviews five tools for agencies with no prices at all, and describes Bitrix24’s CRM and HR in a few lines. Productive’s guide (January 23, 2026) reviews ten tools and quotes no ClickUp price. Teamwork.com’s guide (published October 20, 2026, updated December 3, 2026) reviews eleven, includes a 20-seat example and lists prices for each, but mentions CRM only as a HubSpot integration and does not mention HR.",
+          "None of them prices a 20-person agency across projects, CRM and HR, and none says what happens to leave and attendance. That is the gap here. It is also written by a vendor, so every figure carries its source and the date we read it.",
+        ],
+      },
+      {
+        heading: "What does ClickUp cost for 20 people?",
+        paragraphs: [
+          "We could not read dollar prices from ClickUp’s own pricing page. The copy we retrieved describes each paid tier as “billed per user per month” and gives no figures, and it carries no date. So the numbers below come from Teamwork.com’s ClickUp guide, updated December 3, 2026, which lists ClickUp Unlimited at US$7 and Business at US$12 per user per month billed yearly, and also a newer lineup with Business at US$17 and Max at US$100. The same guide works out 20 Business seats at US$2,880 a year. Treat these as a second-hand reading, and check ClickUp’s pricing page for your renewal.",
+          "On the same page we read, the plan lists mention real-time chat from the free tier, native time tracking from Unlimited and advanced time tracking from Business. They do not mention CRM or HR. ClickUp’s own site presents CRM as something you set up inside ClickUp, which is a build, not a plan inclusion.",
+        ],
+        table: {
+          head: ["Option", "Published price", "20 people, one year", "What the price covers"],
+          rows: [
+            ["ClickUp Unlimited", "US$7 per user per month, billed yearly (per Teamwork.com, December 3, 2026)", "US$1,680", "Projects, docs, chat, time tracking. CRM and HR are not listed"],
+            ["ClickUp Business", "US$12 per user per month, billed yearly (per Teamwork.com, December 3, 2026)", "US$2,880", "Adds advanced time tracking and workload views. CRM and HR are not listed"],
+            ["ClickUp Business, newer lineup", "US$17 per user per month, billed yearly (per Teamwork.com, December 3, 2026)", "US$4,080", "Same scope as above; confirm on ClickUp’s page"],
+            ["MyTaskly Growth", "US$100 per workspace per month, up to 30 members (last read December 18, 2026)", "US$1,200", "Projects, CRM, HR (attendance, shifts, leave, payroll records), chat and resources"],
+          ],
+        },
+      },
+      {
+        heading: "Where does a flat workspace price start to win?",
+        paragraphs: [
+          "Divide the flat price by the seat price. MyTaskly Growth at US$100 a month equals 8.3 seats of ClickUp Business at US$12, and 14.3 seats of ClickUp Unlimited at US$7. Under those figures, a team below about eight people pays less on ClickUp Business, and below about fourteen pays less on Unlimited. Above that, the flat price is lower, and the gap grows with every hire. A 30-person agency pays US$4,320 a year for ClickUp Business at US$12, against US$1,200 for the workspace.",
+          "That comparison is only fair if you would otherwise add a CRM and an HR tool. If you would not, you are comparing project tools only, and a small team on ClickUp Unlimited is hard to beat on price. Our [savings calculator](/savings) shows how the stack adds up when you do need all of it, and our [monday.com guide](/blog/monday-com-alternatives-small-agencies) runs the same seat maths for another per-seat tool.",
+        ],
+      },
+      {
+        heading: "ClickUp: when it is still the right choice",
+        paragraphs: [
+          "Stay on ClickUp if your pain is delivery work: tasks, docs, goals, time estimates and dashboards. Its feature range is wide, and a five-person team on a lower plan pays little. It also suits teams with a person who enjoys configuring views. Be ready for two trade-offs: seat cost grows with every login, and CRM and HR are things you assemble, not plans you switch on.",
+        ],
+      },
+      {
+        heading: "Other options: Teamwork.com, ActiveCollab and Bitrix24",
+        paragraphs: [
+          "Teamwork.com’s guide lists its own Accelerate plan at US$24.99 per user per month billed annually, with a five-user minimum, and Free for up to five users. ActiveCollab’s guide positions its tool for agencies and lists a 14-day free trial but no prices. Both are project tools first, so CRM and HR still sit elsewhere.",
+          "Bitrix24 is the closest match on shape: one price for a whole team with CRM included. Its pricing page, which we read on December 24, 2026 and did not re-read today, listed Standard at US$99 a month billed annually for 50 users and Professional at US$199 for 100 users, with HR management tools and employee hours tracking on Professional. Our [MyTaskly vs Bitrix24 page](/compare/bitrix24) sets the two side by side, and our [Bitrix24 alternatives guide](/blog/bitrix24-alternatives-small-agencies) covers it in depth.",
+        ],
+      },
+      {
+        heading: "MyTaskly: projects, CRM and HR on one person record",
+        paragraphs: [
+          "MyTaskly is a workspace with projects, CRM, chat and HR. Its [HR module](/hr) covers an employee directory, attendance with shifts, leave requests with manager approval and payroll records. Its [CRM](/crm) turns a lead into a deal on a pipeline in the same workspace. Plans are priced per workspace, not per person: Starter covers projects, timelines and chat, Team adds CRM, and Growth adds HR and resources. The [pricing page](/pricing) loads the live plans. The last figure we read was US$100 a month for Growth on December 18, 2026. We could not load the page on December 27, so confirm the current price before you decide.",
+          "The limits matter more than the features. MyTaskly is not an ERP: it has no accounting, and inventory is not part of any public plan. It has no ClickUp-style depth in goals, docs or dashboards. We checked our own site code on December 27, 2026 for the plan contents above. The backend code was not available to this update, so features not described on the site were not checked.",
+        ],
+      },
+      {
+        heading: "How do you test a ClickUp alternative in one week?",
+        paragraphs: [
+          "Use real work, not sample data. Day one: add every person who has a login today, including clients and contractors, and note how each one is counted in the price. Day two: rebuild one live client project with tasks, assignees and due dates. Day three: add one real lead and move it to a deal. Day four: file and approve one leave request. Day five: export everything and open the file. Then ask each vendor, in writing, what the total is for your headcount at your renewal date.",
+        ],
+      },
+      {
+        heading: "How do you choose in three questions?",
+        paragraphs: [
+          "Is the gap delivery tooling, or sales and HR? If it is delivery, stay on ClickUp or try an agency project tool. If it is sales and HR, price a flat-price workspace.",
+          "How many people need a login? Under about eight, per-seat pricing is usually fine. From about fifteen up, per-workspace pricing starts to win on the figures above.",
+          "Do you need accounting or inventory in the same system? If yes, none of the options here covers it, and you should look at an ERP.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does ClickUp cost for a 20-person agency?",
+        a: "Teamwork.com’s ClickUp guide, updated December 3, 2026, lists Unlimited at US$7 and Business at US$12 per user per month billed yearly, which is US$1,680 and US$2,880 a year for 20 seats. A newer lineup it lists puts Business at US$17. We could not read figures on ClickUp’s own page, so confirm before you buy.",
+      },
+      {
+        q: "Is ClickUp changing its prices in 2027?",
+        a: "ClickUp’s help article on pricing, read December 27, 2026, says price updates begin no earlier than January 2027 and take effect at your stated renewal, not mid-term. It gives no new figures. Check your renewal date, your seat count and the plan name on your current invoice.",
+      },
+      {
+        q: "Does ClickUp have CRM and HR?",
+        a: "The plan lists we read mention neither CRM nor HR. ClickUp’s own site shows CRM as something you build in ClickUp, and we found no leave or attendance module on its plan list. Confirm with ClickUp whether your needs, such as leave approval, fit what you can build.",
+      },
+      {
+        q: "Does MyTaskly replace ClickUp?",
+        a: "For most agency project work, yes: boards, timelines, assignees and chat are included, and CRM and HR come on higher plans. It lacks ClickUp’s depth in goals, docs and dashboards, has no accounting or inventory, and is not cheaper below roughly eight seats. Run a one-week trial on a live project before you move.",
+      },
+    ],
+    disclosure:
+      "We make MyTaskly, so we know it best and have listed what it does not do. ClickUp’s help articles were read on December 27, 2026; its pricing page showed no dollar figures or date, so the ClickUp prices above come from Teamwork.com’s guide, updated December 3, 2026, and may differ from what ClickUp charges you. Bitrix24 details come from its pricing page, read on December 24, 2026, and were not re-read today. MyTaskly’s plans were last read on December 18, 2026 and could not be re-read on December 27, and our backend code was not available for this update. Prices change and may differ by country, so confirm them with each vendor before you buy.",
+    cta: true,
+  },
+  {
     slug: "monday-com-alternatives-small-agencies",
     title: "monday.com Alternatives for Small Agencies: Price 20 Seats Before You Switch",
     metaTitle: "monday.com Alternatives for Small Agencies (Prices Checked)",
