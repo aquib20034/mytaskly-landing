@@ -251,18 +251,26 @@ export const posts: Article[] = [
     title: "Leave and Attendance Software for Small Software Companies: What to Check Before You Pay",
     metaTitle: "Leave and Attendance Software for Small Software Companies",
     description:
-      "Choosing leave and attendance software for a small software company? Compare Leaveboard, Sage HR, BambooHR and MyTaskly on a 20-person team, with checked prices and limits.",
+      "Choosing leave and attendance software for a small software company? Compare Leaveboard, Timetastic, CharlieHR, Sage HR, BambooHR and MyTaskly on a 20-person team, with dated prices and limits.",
     date: "2026-12-20",
     kicker: "Compare",
     paragraphs: [
       "A sprint is planned on Monday. On Thursday you find that two of the four developers on it have approved leave next week, and the leave sits in a tool the delivery lead never opens. Nobody did anything wrong. The leave tool did its job. It just does not know your projects exist.",
-      "This guide is for owners, delivery leads and operations managers at software companies and agencies of 5 to 60 people. It helps you choose between a standalone leave tool, a leave tool with a timesheet add-on, and an HR module inside a project workspace. We compare Leaveboard, Sage HR, BambooHR and MyTaskly on a 20-person team. We make MyTaskly.",
+      "This guide is for owners, delivery leads and operations managers at software companies and agencies of 5 to 60 people. It helps you choose between a standalone leave tool, a leave tool with a timesheet add-on, and an HR module inside a project workspace. We compare Leaveboard, Timetastic, CharlieHR, Sage HR, BambooHR and MyTaskly on a 20-person team. We make MyTaskly.",
     ],
     sections: [
       {
         heading: "What is the best leave and attendance software for a small software company?",
         paragraphs: [
           "If you only need leave requests and balances, a standalone tool is usually the cheapest route: Leaveboard lists a free plan for up to 9 employees and US$1.35 per employee per month after that. If you also need attendance, shifts or timesheets, compare Sage HR and BambooHR add-ons or an HR module such as MyTaskly’s. If your delivery lead needs to see leave while assigning work, check how each option shares data with your project tool before you buy.",
+          "On the prices we read, leave alone runs from about US$324 a year for 20 people on Leaveboard PRO to £1,296 a year (before VAT) on CharlieHR. Adding attendance raises the bill: for example US$1,320 a year on Timetastic’s Rota and Time Clock plan and £2,400 on Sage HR with Timesheets and Shift scheduling. The table below shows each figure and its date.",
+        ],
+      },
+      {
+        heading: "What is the difference between leave management and attendance software?",
+        paragraphs: [
+          "Leave management records time off: requests, approvals, balances and an absence calendar. Attendance software records who actually worked and when: clock-in and clock-out, shifts, breaks and overtime. Many vendors sell the first as the base product and the second as an add-on or a higher plan, so a search for “leave and attendance software” often lands on tools that only do one half.",
+          "You can see this in the prices we read. Timetastic’s Business and Pro plans cover leave and absence only, and clock-in, timesheets and overtime tracking sit on its Rota and Time Clock plan. Sage HR charges £2.50 per employee per month for Timesheets and another £2.50 for Shift scheduling on top of its £5.00 core. BambooHR lists time off in every plan and sells time and attendance as a separate add-on with no published price. A team that bills clients by the hour, or runs a support rota, usually needs both halves. A team on flexible hours that only needs to know who is away can stop at leave.",
         ],
       },
       {
@@ -286,13 +294,17 @@ export const posts: Article[] = [
       {
         heading: "What do the options cost for a 20-person team?",
         paragraphs: [
-          "These are published list prices, before tax. Vendors quote in different currencies and on different bases, so the table keeps each one in its own currency. We read Leaveboard, BambooHR and Sage HR on December 20, 2026. MyTaskly’s figure is from our own pricing page as we read it on December 18, 2026; we could not re-read it on December 20, so confirm it on the page before you decide.",
+          "These are published list prices, before tax. Vendors quote in different currencies and on different bases, so the table keeps each one in its own currency. We read BambooHR and Sage HR on December 29, 2026, and Timetastic and CharlieHR on the same day through stored copies of their pricing pages. Leaveboard was read on December 20, 2026 and could not be re-read on December 29. MyTaskly’s figure is from our own pricing page as we read it on December 18, 2026; our own site could not be reached on December 29, so confirm it on the page before you decide.",
         ],
         table: {
           head: ["Option", "Published price", "20 people, one year", "What the price covers"],
           rows: [
             ["Leaveboard Free", "US$0, up to 9 employees", "Not available at 20", "Time off, leave policies, absence calendar"],
             ["Leaveboard PRO", "US$1.35 per employee per month, billed monthly", "US$324", "Adds advanced leave policies and priority support. The page lists no attendance feature"],
+            ["Timetastic Business", "US$1.50 per user per month", "US$360", "Leave and absence only. 30-day free trial, no card needed"],
+            ["Timetastic Pro", "US$2.50 per user per month", "US$600", "Adds reporting and insights. Still no clock-in or timesheets"],
+            ["Timetastic Rota and Time Clock", "US$5.50 per user per month on the plan table; the page’s FAQ says £4", "US$1,320 at the plan table price", "Adds rotas, clock-in and out, break and overtime tracking, timesheets and payroll export. The page does not explain the two figures"],
+            ["CharlieHR (core HR)", "£108 per month for a team of 15 to 29, before UK VAT", "£1,296 before VAT", "Leave management is in every plan. The page does not mention attendance or timesheets. 7-day free trial"],
             ["Sage HR Core", "£5.00 per employee per month", "£1,200", "Core HR and leave management"],
             ["Sage HR Core plus Timesheets", "£7.50 per employee per month", "£1,800", "Adds the Timesheets add-on at £2.50"],
             ["Sage HR Core plus Timesheets and Shift scheduling", "£10.00 per employee per month", "£2,400", "Adds Shift scheduling at £2.50"],
@@ -311,14 +323,28 @@ export const posts: Article[] = [
       {
         heading: "Sage HR: leave first, other modules as add-ons",
         paragraphs: [
-          "Sage’s [leave management page](https://www.sage.com/en-gb/sage-business-cloud/hr/features/leave-management/) lists unlimited custom time off policies, employee self-service on web and mobile, custom approval flows that can be actioned from email, the mobile app or Slack, a shared company calendar and automated reports that can go to payroll. Core HR with leave management is £5.00 per employee per month, Timesheets £2.50 and Shift scheduling £2.50, with a 30-day trial and no payment details needed for it.",
+          "Sage’s [leave management page](https://www.sage.com/en-gb/sage-business-cloud/hr/features/leave-management/) lists unlimited custom time off policies, employee self-service on web and mobile, custom approval flows that can be actioned from email, the mobile app or Slack, a shared company calendar and automated reports that can go to payroll. Core HR with leave management is £5.00 per employee per month, Timesheets £2.50 and Shift scheduling £2.50, with a 30-day trial and no payment details needed for it. We re-read these prices on December 29, 2026 and found no change.",
           "The page describes Timesheets as a way for employees to track overtime. It does not describe project-level time. A software company that bills by project should check whether that is enough.",
+        ],
+      },
+      {
+        heading: "Timetastic: leave-only plans, attendance on a separate plan",
+        paragraphs: [
+          "Timetastic’s [pricing page](https://www.timetastic.co.uk/pricing) lists Business at US$1.50 per user per month for leave and absence, Pro at US$2.50 with reporting and insights, and Rota and Time Clock at US$5.50 with rotas, clock-in and out, break and overtime tracking, timesheet management and payroll data export. Every plan has a 30-day free trial with no card needed, and Business lists unlimited users and departments. The page’s FAQ gives the Rota and Time Clock price as £4 per user per month, which conflicts with the plan table, so ask Timetastic which applies to you.",
+          "Timetastic’s own [guide to leave systems for small businesses](https://timetastic.co.uk/blog/leave-management-system-small-business), last updated August 19, 2026, recommends Timetastic and says nothing about software teams or capacity planning. The page lists no way to see leave next to project assignments, so test that on a trial.",
+        ],
+      },
+      {
+        heading: "CharlieHR: priced by team size, leave in every plan",
+        paragraphs: [
+          "CharlieHR’s [pricing page](https://charliehr.com/pricing) prices core HR by team-size band, excluding UK VAT: £47 a month for 5 to 9 people, £108 for 15 to 29 and £185 for 30 to 49. A 20-person team sits in the £108 band, and the page says your price changes on the next invoice if your band changes. Leave management is listed in every plan. The page does not mention attendance or timesheets, so we cannot say whether they are included. The trial is 7 days with no card.",
+          "A team that grows from 14 to 15 people moves from £47 to £108 a month on this page, so price your headcount in six months, not only today.",
         ],
       },
       {
         heading: "BambooHR: flat rate for small teams, attendance as an add-on",
         paragraphs: [
-          "The [BambooHR pricing page](https://www.bamboohr.com/pricing-international/) says plans start at US$10 per employee per month, and that companies with 25 or fewer employees pay a flat monthly rate starting at US$250. It also says no annual contract is required. Time off is in every plan. Time and attendance is a separate add-on that lists a time clock, shift scheduling, breaks, project tracking with billable hours, timesheets with approval and overtime calculation. The page publishes no price for it, so request one.",
+          "The [BambooHR pricing page](https://www.bamboohr.com/pricing-international/), read on December 29, 2026, says plans start at US$10 per employee per month, and that companies with 25 or fewer employees pay a flat monthly rate starting at US$250. It also says no annual contract is required. Time off is in every plan. Time and attendance is a separate add-on that lists a time clock, shift scheduling, breaks, project tracking with billable hours, timesheets with approval and overtime calculation. The page publishes no price for it, so request one.",
           "For a team of 20 the flat rate starts well above a per-seat leave tool. What you get for it is a broader HR system. Whether you need that is the real question.",
         ],
       },
@@ -327,8 +353,14 @@ export const posts: Article[] = [
         paragraphs: [
           "MyTaskly’s [HR module](/hr) covers an employee directory with departments and teams, attendance with branches and shift schedules, leave requests with manager approval, payroll batches, and reporting managers captured when someone is invited. The employee record is the same one projects use for assignees, so leave is visible when you plan. HR sits on the Growth plan next to projects, CRM, chat and resources, so you pay for the workspace, not per employee. See our [pricing page](/pricing) for the current plans.",
           "Be clear about the limits. HR is built for small and mid-size teams, not enterprise HR departments with custom approval chains. If you need country-specific tax filing handled in software, confirm payroll on a setup call first. We have not verified per-country public holiday calendars or leave rules, so check that on a trial if your team spans countries. CRM email sequences are still coming soon.",
-          "One gap matters for the Thursday surprise above. As of our last code check on December 18, 2026, assigning a task in MyTaskly does not warn you when the person is on approved leave. Leave and tasks share one people directory, so you can see it, but the check is still yours to make.",
+          "One gap matters for the Thursday surprise above. As of our last code check on December 18, 2026, assigning a task in MyTaskly does not warn you when the person is on approved leave. Our backend code was not available for this update, so we have not re-checked it since. Leave and tasks share one people directory, so you can see it, but the check is still yours to make.",
           "MyTaskly is also not the cheapest. If you only need leave, a standalone tool costs less. It makes sense when you also need projects, CRM and chat and would otherwise pay for them separately. Our [Jira alternative guide](/blog/jira-alternative-with-crm-and-hr) and [savings calculator](/savings) show that sum.",
+        ],
+      },
+      {
+        heading: "Who should not use a project workspace for leave and attendance?",
+        paragraphs: [
+          "If you have fewer than ten people and no shifts, a free or low-cost leave-only tool is enough, and a workspace plan is money you do not need to spend. If you need country-specific statutory leave rules or tax filing handled in software, start with a dedicated HR vendor in your country and confirm coverage in writing. If your team does not plan work in a shared tool today, a better leave tool will not fix the planning problem.",
         ],
       },
       {
@@ -349,6 +381,10 @@ export const posts: Article[] = [
     ],
     faqs: [
       {
+        q: "What is the difference between leave management and attendance software?",
+        a: "Leave management handles requests, approvals, balances and an absence calendar. Attendance software records clock-in and clock-out, shifts, breaks and overtime. Vendors often sell attendance as an add-on or a higher plan, as Timetastic, Sage HR and BambooHR do on the pages we read on December 29, 2026.",
+      },
+      {
         q: "Is there free leave and attendance software for a small software company?",
         a: "Partly. Leaveboard lists a free plan for up to 9 employees with time off tracking, leave policies and an absence calendar, but its plan lists we read do not include attendance. MyTaskly’s Free plan covers up to 3 members and does not include HR, which starts on Growth.",
       },
@@ -358,7 +394,7 @@ export const posts: Article[] = [
       },
       {
         q: "How much does leave software cost for 20 employees?",
-        a: "On the prices we read on December 20, 2026: about US$324 a year on Leaveboard PRO billed monthly, £1,200 a year on Sage HR Core, and from US$3,000 a year on BambooHR at its flat starting rate. Add-ons, tax and currency change these figures, so confirm them with each vendor.",
+        a: "On the prices we read between December 20 and 29, 2026: about US$324 a year on Leaveboard PRO billed monthly, US$360 on Timetastic Business, £1,296 before VAT on CharlieHR, £1,200 on Sage HR Core, and from US$3,000 on BambooHR at its flat starting rate. Those are leave-focused prices. Attendance add-ons, tax and currency change them, so confirm each figure with the vendor.",
       },
       {
         q: "Can leave software warn me when I assign work to someone on leave?",
@@ -366,7 +402,7 @@ export const posts: Article[] = [
       },
     ],
     disclosure:
-      "We make MyTaskly, so we know it best, and we have listed what it does not do. Leaveboard, BambooHR and Sage HR details come from each vendor’s public pages, read on December 20, 2026; Sage HR prices are in pounds as shown on its UK page. MyTaskly’s plans were last read on December 18, 2026. Prices and plans change and may differ by country, so confirm them with each vendor before you buy.",
+      "We make MyTaskly, so we know it best, and we have listed what it does not do. Leaveboard details come from its public pricing page, read on December 20, 2026. BambooHR and Sage HR were re-read on December 29, 2026, and Timetastic and CharlieHR were read the same day through stored copies of their pricing pages. Sage HR and CharlieHR prices are in pounds as shown on their UK pages. MyTaskly’s plans were last read on December 18, 2026; our own site could not be reached on December 29, and our backend code was not available for this update. This post was refreshed on December 29, 2026. Prices and plans change and may differ by country, so confirm them with each vendor before you buy.",
     cta: true,
   },
   {
