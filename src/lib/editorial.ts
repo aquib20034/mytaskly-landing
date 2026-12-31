@@ -28,6 +28,140 @@ export type Article = {
 
 export const posts: Article[] = [
   {
+    slug: "asana-alternatives-small-agencies",
+    title: "Asana Alternatives for Small Agencies: What 20 Seats Cost and What Asana Leaves Out",
+    metaTitle: "Asana Alternatives for Small Agencies: 20-Seat Cost",
+    description:
+      "Looking for an Asana alternative for a 5 to 60 person agency? Price 20 seats on Asana, Teamwork, Productive, Bitrix24 and MyTaskly with dated prices, and see where CRM and HR fit.",
+    date: "2026-12-31",
+    kicker: "Compare",
+    paragraphs: [
+      "Asana is easy to start. Six months later the agency has a sales pipeline in one tool, a leave spreadsheet in another, and a renewal quote that counts seats in blocks of five. Nobody is unhappy with the boards. The trouble is everything around them.",
+      "This guide is for owners and operations leads at software companies and agencies of 5 to 60 people. It prices 20 seats on Asana, sets that against four alternatives, and shows what each plan does and does not cover for CRM and HR. We make MyTaskly, so we say where it is the weaker choice.",
+    ],
+    sections: [
+      {
+        heading: "What is the best Asana alternative for a small agency?",
+        paragraphs: [
+          "It depends on what Asana is missing for you. If the gap is client billing, budgets and utilisation, a project tool built for agencies such as Teamwork.com or Productive is the closer fix. If the gap is a sales pipeline and HR records next to the projects, a flat-price workspace such as Bitrix24 or MyTaskly can cost less once the team passes about ten people, because Asana bills per seat. Price your real headcount before you compare features.",
+        ],
+      },
+      {
+        heading: "How does Asana charge for 20 people?",
+        paragraphs: [
+          "Asana’s pricing page, which we read on December 30, 2026, lists Starter at US$10.99 per user per month billed annually (US$13.49 billed monthly) and Advanced at US$24.99 billed annually (US$30.49 billed monthly). The page has no date, so we also checked The Digital Project Manager’s Asana pricing guide, which shows “Last updated December 28, 2026” and the same four figures.",
+          "Seats come in blocks. The guide’s example is a 12-person team paying for 15 seats, with blocks of five up to 30 users and blocks of ten up to 100. Asana’s own plan table, which we read on December 31, 2026, says time tracking is included from Advanced, but “Timesheets and Budgets” is a paid add-on on every paid plan, and it publishes AI request prices (US$0.50 prepaid, US$0.60 pay-as-you-go) as the only other dollar figures. So a 20-person agency that wants goals, portfolios and time tracking pays for 20 Advanced seats, then asks about the add-on separately.",
+        ],
+      },
+      {
+        heading: "What do the top Asana alternative guides leave out?",
+        paragraphs: [
+          "We read three pages that rank for this topic before writing. Teamwork.com’s guide (published July 1, 2026, updated November 17, 2026) reviews nine tools, quotes no Asana price, mentions CRM only through integrations and does not mention HR. ActiveCollab’s guide (updated December 15, 2026) reviews ten tools with prices for each, notes that ActiveCollab itself has no built-in CRM, and does not mention HR. Productive’s guide (published December 22, 2025, page modified May 26, 2026) reviews twelve tools, prices only Productive, and is the one guide that discusses time off.",
+          "None of them prices a 20-person agency across projects, CRM and HR, and none mentions Asana’s seat blocks. That is the gap here. This page is also written by a vendor, so every figure carries its source and the date we read it.",
+        ],
+      },
+      {
+        heading: "What do the alternatives cost for 20 people?",
+        paragraphs: [
+          "The table multiplies each published price by 20 seats and 12 months, using annual billing where the vendor offers it. Bitrix24 and MyTaskly price per workspace, not per person. These are list prices, not quotes, and tax and currency are not included.",
+          "Two cautions. Productive’s own pricing page was inconsistent when we read it: it showed US$10 and US$12 for Essential and US$25 and US$29 for Professional depending on the toggle and the detail text, and its “total for 10 users” lines did not match a flat per-seat rate. We used US$10 and US$25 and you should confirm both with Productive. And MyTaskly’s own pricing page could not be loaded today, so its figure is the one we read on December 18, 2026.",
+        ],
+        table: {
+          head: ["Option", "Published price", "20 people, one year", "What the plan lists"],
+          rows: [
+            ["Asana Starter", "US$10.99 per user per month, billed annually (Asana, December 30, 2026)", "US$2,638", "Timeline, dashboards, automations. No CRM or HR on the plan list"],
+            ["Asana Advanced", "US$24.99 per user per month, billed annually (Asana, December 30, 2026)", "US$5,998", "Adds portfolios, goals, time tracking. Timesheets and Budgets is a paid add-on. No CRM or HR on the plan list"],
+            ["Teamwork.com Basics", "US$9.99 per user per month, billed yearly, 3-user minimum (Teamwork.com, December 31, 2026)", "US$2,398", "Projects. Timesheets, workload and capacity are on the page; no time off management, no built-in CRM listed"],
+            ["Teamwork.com Accelerate", "US$24.99 per user per month, billed yearly, 5-user minimum (Teamwork.com, December 31, 2026)", "US$5,998", "Adds HubSpot integration; no built-in CRM listed"],
+            ["Productive Essential", "US$10 per user per month (Productive, December 30, 2026; page inconsistent)", "US$2,400", "Includes basic time off management. Sales CRM features are listed without a plan tag"],
+            ["Bitrix24 Standard", "US$99 per month billed annually, up to 50 users (Bitrix24, December 31, 2026)", "US$1,188", "CRM included. HR tools are not on this plan"],
+            ["Bitrix24 Professional", "US$199 per month billed annually, up to 100 users (Bitrix24, December 31, 2026)", "US$2,388", "Adds HR management tools and employee hours tracking"],
+            ["MyTaskly Growth", "US$100 per workspace per month, up to 30 members (last read December 18, 2026)", "US$1,200", "Projects, CRM, HR (directory, attendance, shifts, leave, payroll records), chat and resources"],
+          ],
+        },
+      },
+      {
+        heading: "Where does a flat workspace price start to win?",
+        paragraphs: [
+          "Divide the flat price by the seat price, then add Asana’s blocks. MyTaskly Growth at US$100 a month equals 9.1 seats of Asana Starter at US$10.99, and only 4 seats of Advanced at US$24.99. Because Asana sells seats in blocks, a team of 6 to 10 people buys 10 Starter seats, which is US$109.90 a month. A 12-person team buys 15, which is US$164.85. Past five people, the flat price is lower than Starter on those figures, and the gap widens with each block.",
+          "That comparison is only fair if you would otherwise add a CRM and an HR tool. Asana’s plan list shows neither, and its page describes HR and facilities as a separate product, Asana Service Management. If you only need boards, a five-person team on Asana Starter or the free Personal plan is hard to beat on price. Our [savings calculator](/savings) shows how the stack adds up when you need all of it, and our [monday.com guide](/blog/monday-com-alternatives-small-agencies) and [ClickUp guide](/blog/clickup-alternatives-small-agencies) run the same seat maths for two other per-seat tools.",
+          "The table below applies the block rule to the plan lists above, using annual billing. It assumes Asana seats are bought in blocks of five from six users up to 30, as The Digital Project Manager’s guide describes. MyTaskly Growth stays at one price up to 30 members, so the same figure repeats in every row.",
+        ],
+        table: {
+          head: ["Team size", "Seats Asana bills", "Asana Starter, one year", "Asana Advanced, one year", "MyTaskly Growth, one year"],
+          rows: [
+            ["6 to 10 people", "10", "US$1,319", "US$2,999", "US$1,200"],
+            ["11 to 15 people", "15", "US$1,978", "US$4,498", "US$1,200"],
+            ["16 to 20 people", "20", "US$2,638", "US$5,998", "US$1,200"],
+            ["21 to 25 people", "25", "US$3,297", "US$7,497", "US$1,200"],
+            ["26 to 30 people", "30", "US$3,956", "US$8,996", "US$1,200"],
+          ],
+        },
+      },
+      {
+        heading: "Asana: when it is still the right choice",
+        paragraphs: [
+          "Stay on Asana if your pain is delivery work: tasks, timelines, goals and portfolios across a few departments, with the people who need access already counted. Its plan table shows unlimited users on Starter and Advanced, and a free Personal plan for two users. Two trade-offs come with it: seats are bought in blocks, so a 16-person team pays for 20, and CRM and HR are not on the plan list, so they sit in other tools.",
+        ],
+      },
+      {
+        heading: "Teamwork.com and Productive: when the gap is client billing",
+        paragraphs: [
+          "If you bill clients by the hour and need budgets, workload and utilisation, Teamwork.com and Productive are built for that. Teamwork.com’s page lists timesheets, workload planning and capacity, with Basics from US$9.99 and Accelerate from US$24.99 per user per month billed yearly. It does not list time off management, and ActiveCollab’s guide says it has no built-in CRM. Productive’s guide says it includes a sales CRM and, on its Essential plan, basic time off management, with advanced time off and an approval flow on Professional.",
+          "Their price grows with each person, like Asana’s, so run the same 20-seat sum before you move. Our [Jira alternative guide](/blog/jira-alternative-with-crm-and-hr) covers the case where engineering tickets, not client billing, drive the choice.",
+        ],
+      },
+      {
+        heading: "Bitrix24: the closest match on shape",
+        paragraphs: [
+          "Bitrix24 prices a whole team on one fee. Its page, which says prices are “as of November, 2026” and which we read on December 31, 2026, lists Standard at US$99 a month billed annually for up to 50 users and Professional at US$199 for up to 100. Every plan includes some CRM, and HR management tools and employee hours tracking appear only from Professional. Our [Bitrix24 alternatives guide](/blog/bitrix24-alternatives-small-agencies) and the [MyTaskly vs Bitrix24 page](/compare/bitrix24) go deeper.",
+        ],
+      },
+      {
+        heading: "MyTaskly: projects, CRM and HR on one person record",
+        paragraphs: [
+          "MyTaskly is a workspace with projects, CRM, chat and HR. Its [HR module](/hr) covers an employee directory, attendance with shifts, leave requests with manager approval and payroll records. Its [CRM](/crm) takes a lead to a deal on a pipeline in the same workspace. Plans are priced per workspace: on December 18, 2026 the [pricing page](/pricing) listed Free at US$0 for up to 3 members, Starter at US$20 for up to 8, Team at US$49 for up to 15 (adds CRM) and Growth at US$100 for up to 30 (adds HR and resources). A 20-person agency that wants CRM and HR needs Growth. We could not load the live page today, so confirm the price before you decide.",
+          "The limits matter more than the features. MyTaskly is not an ERP: it has no accounting, and inventory is not part of any public plan. It does not match Asana’s goals, portfolios and automation depth. We checked our own site code on December 31, 2026 for the plan contents above. The backend code was not available to this update, so we make no claims about features that the site does not describe.",
+        ],
+      },
+      {
+        heading: "How do you test an Asana alternative in one week?",
+        paragraphs: [
+          "Use real work, not sample data. Day one: list every person who has a login, including clients and contractors, and ask each vendor how they are counted. Day two: rebuild one live client project with tasks, assignees and due dates. Day three: add one real lead and move it to a deal. Day four: file and approve one leave request. Day five: export everything and open the file. Then ask each vendor, in writing, for the total at your headcount and renewal date.",
+        ],
+      },
+      {
+        heading: "How do you choose in three questions?",
+        paragraphs: [
+          "Is the gap delivery tooling, client billing, or sales and HR? Delivery: stay on Asana. Billing and utilisation: price Teamwork.com or Productive. Sales and HR: price a flat-price workspace.",
+          "How many people need a login, counting Asana’s blocks? Under about six, per-seat pricing is usually fine. From about ten up, per-workspace pricing starts to win on the figures above.",
+          "Do you need accounting or inventory in the same system? If yes, none of the options here covers it, and you should look at an ERP.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does Asana cost for a 20-person agency?",
+        a: "Asana’s pricing page, read December 30, 2026, lists Starter at US$10.99 and Advanced at US$24.99 per user per month billed annually. For 20 seats that is about US$2,638 and US$5,998 a year. Timesheets and Budgets is a paid add-on on every paid plan, so ask for the total with it.",
+      },
+      {
+        q: "Does Asana charge for seats in blocks?",
+        a: "Yes, according to The Digital Project Manager’s Asana guide, last updated December 28, 2026. Seats go up one at a time to five users, then in blocks of five up to 30 and blocks of ten up to 100. A 12-person team pays for 15 seats. Confirm the rule on your own quote.",
+      },
+      {
+        q: "Does Asana have CRM and HR?",
+        a: "Neither appears on the plan lists we read. Asana’s page shows Salesforce, Tableau and Power BI connectors from Advanced and describes IT, HR, facilities and legal work as a separate product, Asana Service Management. Ask Asana whether leave approval and a sales pipeline fit what you can build.",
+      },
+      {
+        q: "Does MyTaskly replace Asana?",
+        a: "For most agency project work, yes: boards, timelines, assignees and chat are included, and CRM and HR come on higher plans. It lacks Asana’s goals, portfolios and automation depth, has no accounting or inventory, and is not cheaper for a team of about five or fewer. Run a one-week trial on a live project first.",
+      },
+    ],
+    disclosure:
+      "We make MyTaskly, so we know it best and have listed what it does not do. Asana’s prices were read from its pricing page on December 30, 2026, which shows no date; the Digital Project Manager guide shows a last-updated date of December 28, 2026. Teamwork.com and Bitrix24 prices were read on December 31, 2026, and Productive’s page on December 30, 2026 and was inconsistent, so confirm it. MyTaskly’s plans were last read on December 18, 2026 and could not be re-read today, and our backend code was not available for this update. Prices change and may differ by country, so confirm them with each vendor before you buy.",
+    cta: true,
+  },
+  {
     slug: "clickup-alternatives-small-agencies",
     title: "ClickUp Alternatives for Small Agencies: Count Your Seats Before the 2027 Price Change",
     metaTitle: "ClickUp Alternatives for Small Agencies: 20-Seat Cost",
